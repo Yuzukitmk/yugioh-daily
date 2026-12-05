@@ -19,6 +19,12 @@ color:#1a1408;font-weight:600}.day:hover{border-color:var(--gold);color:var(--tx
 .dayhead{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--line);padding-bottom:10px}
 .dayhead h2{margin:0;font-size:22px}.dayhead .wk{color:var(--mut);font-size:14px}
 .dayhead .sum{margin-left:auto;font-size:12.5px;color:var(--gold)}
+.dayhead h3{margin:0;font-size:22px;line-height:1.3}
+.zone{margin-top:60px;scroll-margin-top:16px}
+.zonehead{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid rgba(216,180,90,.38);padding-bottom:12px}
+.zonehead h2{margin:0;font-size:27px;letter-spacing:.02em}
+.zonehead .zmeta{font-size:12.5px;color:var(--mut)}
+.zone>.days{margin-top:14px}
 .sec{margin-top:26px}.sec h3{margin:0 0 12px;font-size:16px;color:var(--gold);letter-spacing:.04em}
 .sec h3 span{color:var(--mut);font-size:12.5px;margin-left:8px;letter-spacing:0}
 .hint{margin:-4px 0 12px;color:var(--mut);font-size:12.5px}
@@ -201,19 +207,1337 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
 <div id="view-daily" class="view"><div class="wrap">
 <header><div class="kicker">YU-GI-OH! DAILY DIGEST</div>
 <h1>游戏王日报<small>2026 年 12 月 4 日</small></h1>
-<div class="badges"><span class="badge">累计收录 <b>157</b></span>
-<span class="badge">今日新卡 <b>6</b></span>
+<div class="badges"><span class="badge">累计收录 <b>186</b></span>
+<span class="badge">今日新卡 <b>46</b></span>
 <span class="badge">禁卡表 OCG <b>2026-10-01</b></span>
 <span class="badge">覆盖 <b>22</b> 天</span></div>
-<div class="days"><span class="lab">历史</span><a class="day active" href="#d-2026-12-04">12-04</a><a class="day " href="#d-2026-12-02">12-02</a><a class="day " href="#d-2026-11-24">11-24</a><a class="day " href="#d-2026-11-22">11-22</a><a class="day " href="#d-2026-11-20">11-20</a><a class="day " href="#d-2026-11-19">11-19</a><a class="day " href="#d-2026-11-15">11-15</a><a class="day " href="#d-2026-11-13">11-13</a><a class="day " href="#d-2026-11-12">11-12</a><a class="day " href="#d-2026-11-11">11-11</a><a class="day " href="#d-2026-11-10">11-10</a><a class="day " href="#d-2026-11-09">11-09</a><a class="day " href="#d-2026-11-07">11-07</a><a class="day " href="#d-2026-11-05">11-05</a><a class="day " href="#d-2026-11-04">11-04</a><a class="day " href="#d-2026-10-31">10-31</a><a class="day " href="#d-2026-10-30">10-30</a><a class="day " href="#d-2026-10-23">10-23</a><a class="day " href="#d-2026-10-22">10-22</a><a class="day " href="#d-2026-10-21">10-21</a><a class="day " href="#d-2026-10-20">10-20</a><a class="day " href="#d-2026-10-19">10-19</a></div>
 <p class="legend">新卡只收 OCG 与 MD 两条线（TCG 新卡已按你的要求移除）。下方日期＝情报公开日，不是发售日；每张卡的真实发售时间见「首次发售」行，早于本次商品发售的卡归入「复刻 / 再录」。</p>
 </header>
 <section class="board"><div class="board-head"><h2>禁卡表 · 最新一期</h2><span class="sub">适用 2026-10-01 · 共 202 张 · 本期变动 24 条</span></div><p class="bnote">本期新规制：ban 3 · limit 11 · semi 5 · free 5。完整条目（日文名 / 英文名 / 变动类型 / 往期更新）在禁卡表专页。</p><p style="margin-top:10px"><a class="pagelink" href="#bans" onclick="show('bans');return false">打开禁卡表专页 →</a></p></section>
-<h2 class="sect-title" id="cards">新卡情报</h2>
 
-  <div class="dayblock" id="d-2026-12-04">
-    <div class="dayhead"><h2>2026.12.04</h2><span class="wk">周五</span><span class="sum">OCG 0 张 · MD 6 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section><section class="sec"><h3>MD 新卡<span>6 张</span></h3><div class="grid">
+<section class="zone" id="z-ocg">
+  <div class="zonehead"><h2>OCG 新卡区</h2><span class="zmeta">17 天 · 共 54 张</span></div>
+  <div class="days"><span class="lab">日期</span><a class="day active" href="#d-ocg-2026-12-02">12-02</a><a class="day " href="#d-ocg-2026-11-22">11-22</a><a class="day " href="#d-ocg-2026-11-20">11-20</a><a class="day " href="#d-ocg-2026-11-15">11-15</a><a class="day " href="#d-ocg-2026-11-13">11-13</a><a class="day " href="#d-ocg-2026-11-12">11-12</a><a class="day " href="#d-ocg-2026-11-11">11-11</a><a class="day " href="#d-ocg-2026-11-10">11-10</a><a class="day " href="#d-ocg-2026-11-09">11-09</a><a class="day " href="#d-ocg-2026-11-07">11-07</a><a class="day " href="#d-ocg-2026-11-04">11-04</a><a class="day " href="#d-ocg-2026-10-31">10-31</a><a class="day " href="#d-ocg-2026-10-23">10-23</a><a class="day " href="#d-ocg-2026-10-22">10-22</a><a class="day " href="#d-ocg-2026-10-21">10-21</a><a class="day " href="#d-ocg-2026-10-20">10-20</a><a class="day " href="#d-ocg-2026-10-19">10-19</a></div>
+  
+  <div class="dayblock" id="d-ocg-2026-12-02">
+    <div class="dayhead"><h3>2026.12.02</h3><span class="wk">周三</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/CH03-20261202-0-apprentice-magician-of-the-lamp.webp" alt="Apprentice Magician of the Lamp" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
+          <h3>Apprentice Magician of the Lamp</h3>
+          <div class="cn">灯火之见习魔导士</div>
+          <div class="meta">等级4 · 炎属性 · 魔法师族 · 效果怪兽 · ATK 200 / DEF 200</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡在规则上当作「伟魔」卡使用。这个卡名的①②效果1回合各只能使用1次。
+<br>①：自己有被除外的魔法师族怪兽或融合怪兽的场合才能发动。这张卡从手卡特殊召唤。
+<br>②：自己场上其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上的1张表侧表示的魔法卡送去墓地。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/dec-2-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/CH03-20261202-1-epistle-magistus.webp" alt="Epistle Magistus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
+          <h3>Epistle Magistus</h3>
+          <div class="cn">贤者的书简<span class="arch">字段 伟魔</span></div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡1回合只能发动1张。这张卡发动的回合，自己不是魔法师族怪兽不能从手卡·卡组·墓地特殊召唤。
+<br>①：可以从以下效果选择1个发动。
+<br>●从卡组把「贤者之书简」以外的1张「伟魔」「恩底弥翁」「魔女工艺」魔法·陷阱卡加入手卡。
+<br>●场上表侧表示的魔法卡有4张以上的场合才能发动。从卡组把1只魔法师族怪兽特殊召唤。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/dec-2-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-22">
+    <div class="dayhead"><h3>2026.11.22</h3><span class="wk">周日</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261122-0-cubic-vajra.webp" alt="Cubic Vajra" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>Cubic Vajra</h3>
+          <div class="cn">方界・伐折罗（暂译）<span class="arch">字段 方界</span></div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡名的①②效果1回合各只能使用1次。<br>①：从卡组把1张具有放置方界指示物效果的卡加入手牌，那张卡是怪兽的场合，再给对手造成800点伤害。<br>②：把墓地的这张卡除外才能发动：从自己墓地选1只「方界胤 毗贾姆」特殊召唤，那之后可以从额外卡组把1只「方界」融合怪兽融合召唤（用手卡·场上的怪兽作为素材）。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-22-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-20261122-0-white-horned-buster-dragon.webp" alt="White-Horned Buster Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>White-Horned Buster Dragon</h3>
+          <div class="cn">白角爆裂龙（暂译）</div>
+          <div class="meta">等级10 · 暗属性 · 龙族 · 效果怪兽 · ATK 4000 / DEF 1400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤・不能通常盖放。只有自己除外区表侧表示怪兽的攻击力合计在4000以上，或自己里侧除外的卡在5张以上的场合，才能从手卡特殊召唤。用这个方式对「白角爆裂龙」的特殊召唤1回合只能有1次。<br>这张卡的效果1回合只能使用1次。<br>①：对手发动魔法卡，或对手场上的怪兽发动效果的场合（快速效果）可以发动：把自己墓地1张与该卡同种类（怪兽或魔法）的卡除外，那个发动无效，这张卡的攻击力上升600。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-22-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-20">
+    <div class="dayhead"><h3>2026.11.20</h3><span class="wk">周五</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261120-0-illusion-palladium-oracle-mahad.webp" alt="Illusion Palladium Oracle Mahad" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>Illusion Palladium Oracle Mahad</h3>
+          <div class="cn">幻影守护神官 马哈德（暂译）</div>
+          <div class="meta">等级7 · 光属性 · 魔法师族 · 效果怪兽 · ATK 2500 / DEF 2100</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡名的①效果1回合只能特殊召唤1次。<br>①：自己除外区有光·暗属性怪兽的场合可以发动：把这张卡从手卡特殊召唤。<br>②：场上存在暗属性怪兽的场合，这张卡的原本攻击力变成2倍。<br>③：这张卡战斗破坏怪兽，且自己场上或墓地有「黑魔术师」的场合：给对手造成那只被破坏怪兽原本攻击力数值的伤害。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-20-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261120-1-high-speed-aria.webp" alt="High Speed Aria" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>High Speed Aria</h3>
+          <div class="cn">高速咏叹调（暂译）</div>
+          <div class="meta">通常陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：从以下效果中选1个发动，那之后从手卡把1张卡送去墓地。<br>●以双方墓地1只怪兽为对象：把那只怪兽特殊召唤到自己场上。<br>●从额外卡组把1只融合怪兽融合召唤（用手卡·场上的怪兽作为素材）。<br>●把手卡1只仪式怪兽仪式召唤（用手卡·场上合计等级达到其等级的怪兽作为祭品）。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-20-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-15">
+    <div class="dayhead"><h3>2026.11.15</h3><span class="wk">周日</span><span class="sum">新 5</span></div>
+    <section class="sec"><h3>新卡<span>5 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261115-0-ghostrick-spunkie.webp" alt="Ghostrick Spunkie" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Spunkie</h3>
+          <div class="cn">鬼计鬼火<span class="arch">字段 鬼计</span></div>
+          <div class="meta">等级1 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 300 / DEF 200</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。自己场上有「鬼计」怪兽的场合才能通常召唤。<br>①：对手在场上发动怪兽效果时（速攻效果）可以发动。将这张卡从手牌以里侧守备表示特殊召唤。那之后，从自己手牌・卡组选1张「鬼计」场地魔法卡或永续陷阱卡以表侧表示放置到自己场上。对手墓地的卡在5张以上的场合，可以再从自己手牌将1只怪兽以里侧守备表示特殊召唤。<br>②：1回合1次可以发动。将这张卡变成里侧守备表示。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261115-1-ghostrick-freeze.webp" alt="Ghostrick Freeze" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Freeze</h3>
+          <div class="cn">鬼计冻结<span class="arch">字段 鬼计</span></div>
+          <div class="meta">永续陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：自己场上没有表侧表示的「鬼计」以外的卡的场合，对手场上盖放的魔法・陷阱卡直到下个回合结束时不能发动。<br>②：1回合1次可以发动。将自己墓地・除外状态的「鬼计」卡最多5张洗回卡组。<br>③：这张卡在持有者场上被对手送去墓地的场合可以发动。将对手场上的怪兽全部变成里侧守备表示。那些怪兽不能变更表示形式。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/VP26-20261115-1-summon-thunder-blast.webp" alt="Counterattack Hand" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
+          <h3>Counterattack Hand</h3>
+          <div class="cn">反击的手牌（暂译）</div>
+          <div class="meta">速攻魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/VP26-20261115-2-the-three-musketeers-of-summoning-god.webp" alt="Summon Thunder Blast" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
+          <h3>Summon Thunder Blast</h3>
+          <div class="cn">召雷弹（暂译）</div>
+          <div class="meta">永续陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无图</div></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
+          <h3>The Three Musketeers of Summoning God</h3>
+          <div class="cn">呼唤神的三铳士（暂译）</div>
+          <div class="meta">等级5 · 光属性</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-13">
+    <div class="dayhead"><h3>2026.11.13</h3><span class="wk">周五</span><span class="sum">新 1</span></div>
+    <section class="sec"><h3>新卡<span>1 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/yos3-20261113-0-spellbook-genius-of-prophecy.webp" alt="Spellbook Genius of Prophecy" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">yos3</span></div>
+          <h3>Spellbook Genius of Prophecy</h3>
+          <div class="cn">魔导书贤才 巴特尔（暂译）</div>
+          <div class="meta">等级2 · 水属性 · 魔法师族 · 效果怪兽 · ATK 500 / DEF 400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②③的效果1回合各能使用1次。<br>①：这张卡以抽卡以外的方式加入手牌的场合可以发动。将这张卡特殊召唤。<br>②：自己的场上或墓地有「恩底弥翁之圣月皇太子 雷格鲁斯」的场合，将自己墓地的1张魔法卡除外可以发动。从手牌将1只怪兽特殊召唤。<br>③：战斗阶段（速攻效果）：将自己墓地的1张魔法卡除外，以场上1只表侧表示怪兽为对象可以发动。将那只怪兽变成里侧守备表示。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-13-2026/yos3/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-12">
+    <div class="dayhead"><h3>2026.11.12</h3><span class="wk">周四</span><span class="sum">新 1</span></div>
+    <section class="sec"><h3>新卡<span>1 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/yo13-20261112-0-conviction-of-the-unchained.webp" alt="Conviction of the Unchained" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">yo13</span></div>
+          <h3>Conviction of the Unchained</h3>
+          <div class="cn">破械断狱（暂译）</div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：以场上的最多2张魔法・陷阱卡（包含自己场上的卡）为对象可以发动。将那些卡破坏。破坏的卡是里侧表示的卡的场合，可以再从自己卡组将1只「破械」怪兽送去墓地。<br>②：场上的这张卡被「破械」卡的效果破坏的场合可以发动。从自己卡组将1只等级8的「破械」怪兽特殊召唤。那之后，可以将自己手牌的1张卡和对手墓地的1张卡洗回卡组。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-12-2026/yo13/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-11">
+    <div class="dayhead"><h3>2026.11.11</h3><span class="wk">周三</span><span class="sum">新 12</span></div>
+    <section class="sec"><h3>新卡<span>12 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-001.webp" alt="Blue-Eyes Alternative White Dragon, the Guided Phantom Beast" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Blue-Eyes Alternative White Dragon, the Guided Phantom Beast</h3>
+          <div class="cn">蓝眼亚白龙・引导幻兽（暂译）</div>
+          <div class="meta">等级8 · 光属性 · 龙族 · 效果怪兽 · ATK 3000 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：这张卡在手牌的场合可以发动。从自己手牌・卡组将1只「青眼白龙」除外，将这张卡特殊召唤。那之后，可以从自己手牌・卡组・墓地将1张「无尽黑暗」以表侧表示放置在自己的场上区域。<br>②：自己除外状态有「青眼」怪兽的场合，以对手场上的1张卡为对象可以发动。将那张卡除外。这张卡这个回合不能攻击。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-002.webp" alt="Krystal Cloud Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Krystal Cloud Dragon</h3>
+          <div class="cn">水晶云龙（暂译）</div>
+          <div class="meta">等级6 · 光属性 · 龙族 · 效果怪兽 · ATK 2500 / DEF 1000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②效果1回合各能使用1次。<br>①：自己场上没有怪兽的场合，或者自己场上的怪兽全部是记述了「无尽黑暗」的怪兽的场合才能发动。把这张卡从手牌特殊召唤。<br>②：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1只记述了「无尽黑暗」的怪兽（等级6的怪兽除外）加入手牌。自己存在被除外的「蓝眼」怪兽的场合，可以改为把2只属性不同的那类怪兽加入手牌。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-003.webp" alt="Assault Slash Wyvern" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Assault Slash Wyvern</h3>
+          <div class="cn">突袭斩翼龙（暂译）</div>
+          <div class="meta">等级4 · 光属性 · 龙族 · 效果怪兽 · ATK 1800 / DEF 1000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②效果1回合各能使用1次。<br>①：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1只「蓝眼」怪兽送去墓地或除外。<br>②：自己存在被除外的「蓝眼」怪兽的场合，可以把这张卡解放发动。从自己的卡组·墓地选1只记述了「无尽黑暗」的怪兽（「突袭斩翼龙」除外）或者1只「蓝眼白龙」特殊召唤。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-004.webp" alt="Saggi the Dark Sacrifice Clown" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Saggi the Dark Sacrifice Clown</h3>
+          <div class="cn">暗黑牺牲小丑・萨基（暂译）</div>
+          <div class="meta">等级3 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 600 / DEF 1500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②③效果1回合各能使用1次。<br>①：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1张记述了「无尽黑暗」的魔法·陷阱卡或者1张「暗黑牺牲」加入手牌。<br>②：自己存在被除外的「蓝眼」怪兽的对手回合，可以把这张卡解放，以场上1只怪兽为对象发动。那只怪兽破坏。<br>③：自己场上的龙族怪兽要被卡的效果破坏的场合，可以作为代替把这张卡从手牌·场上除外。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-027.webp" alt="Blue-Eyes Chaos MAXIMUM Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Blue-Eyes Chaos MAXIMUM Dragon</h3>
+          <div class="cn">蓝眼混沌极限龙（暂译）</div>
+          <div class="meta">等级8 · 暗属性 · 龙族 · 仪式效果怪兽 · ATK 4000 / DEF 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">以「混沌形态」降临。这张卡只能通过仪式召唤特殊召唤。这个卡名的①效果1回合只能使用1次。<br>①：可以把这张卡从手牌除外发动。从卡组·墓地·被除外的卡中把1张「新混沌形态」加入手牌。<br>②：自己记述了「无尽黑暗」的怪兽攻击守备表示怪兽的场合，给对手造成贯通战斗伤害。<br>③：这张卡进行战斗给对手造成的战斗伤害变成2倍。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-029.webp" alt="Neo Blue-Eyes Hyper Ultimate Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Neo Blue-Eyes Hyper Ultimate Dragon</h3>
+          <div class="cn">真青眼超究极龙（暂译）</div>
+          <div class="meta">等级10 · 光属性 · 龙族 · 融合效果怪兽 · ATK 4500 / DEF 3800</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「青眼白龙」＋卡名记述「无尽黑暗」的怪兽（或「青眼白龙」）×2<br>①：这张卡在同1次战斗阶段中可以攻击怪兽3次。<br>②：自己主要阶段可以发动。从自己的卡组・墓地选1张卡名记述「无尽黑暗」的魔法・陷阱卡在自己场上盖放。<br>③：对手发动场上的怪兽的效果时可以发动。将那只怪兽除外。</p></details>
+          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-049.webp" alt="Endless Darkness" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Endless Darkness</h3>
+          <div class="cn">无尽黑暗（暂译）</div>
+          <div class="meta">场地魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②③的效果1回合各能使用1次。<br>①：原本攻击力4000以上的自己场上的怪兽不会被效果破坏，对手不能将它们作为效果的对象。<br>②：自己主要阶段可以发动。从卡组将「无尽黑暗」以外的1张卡名记述「无尽黑暗」的卡加入手牌。那之后，选1张自己的手牌丢弃。<br>③：这张卡被对手破坏的场合可以发动。从卡组将1只攻击力4000的10星怪兽加入手牌。</p></details>
+          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-050.webp" alt="Neo Chaos Form" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Neo Chaos Form</h3>
+          <div class="cn">新・混沌形态（暂译）</div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的以下效果1回合只能有1次使用其中任意1个。<br>●将自己手牌・墓地・除外状态的怪兽作为融合素材返回卡组，将1只「青眼」融合怪兽融合召唤。<br>●为使等级合计达到仪式召唤的怪兽的等级以上，将自己手牌・场上・墓地的卡名记述「无尽黑暗」的怪兽或「青眼白龙」除外，将自己手牌・除外状态的1只「混沌」仪式怪兽仪式召唤。</p></details>
+          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-051.webp" alt="Dimension Transcend" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Dimension Transcend</h3>
+          <div class="cn">次元超越（暂译）</div>
+          <div class="meta">速攻魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：将卡名记述「无尽黑暗」的自己墓地・除外状态的1只怪兽特殊召唤。在对手发动过效果的回合发动这张卡的场合，也可以从卡组选要特殊召唤的怪兽。<br>②：自己・对手的战斗阶段开始时，将墓地的这张卡除外可以发动。将自己的除外状态的1只「青眼白龙」特殊召唤。用这个效果特殊召唤的怪兽在战斗阶段结束时除外。</p></details>
+          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/PASO-071.webp" alt="Pandemic Infection" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
+          <h3>Pandemic Infection</h3>
+          <div class="cn">大流行感染（暂译）</div>
+          <div class="meta">通常陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：以卡名记述「无尽黑暗」的自己场上・墓地的1只怪兽为对象可以发动。自己失去那只怪兽的攻击力数值的LP。这个回合，对手场上的怪兽的攻击力下降那个数值。<br>②：将墓地的这张卡除外，以对手场上的1只攻击力0的怪兽为对象可以发动。将那只怪兽除外。</p></details>
+          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261111-0-marincess-blue-crystal-heart.webp" alt="Marincess Blue Crystal Heart" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Marincess Blue Crystal Heart</h3>
+          <div class="cn">海晶少女 蓝水晶心</div>
+          <div class="meta">连接2 · 水属性 · 电子界族 · 连接效果怪兽 · ATK 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「海晶少女」怪兽×2<br>这张卡在规则上当作「海晶少女 水晶心」使用。这个卡名的①②效果1回合各能使用1次。<br>①：以自己墓地1只「海晶少女」连接怪兽为对象才能发动。那只怪兽特殊召唤到这张卡所指向的自己的区域。<br>②：这张卡作为连接3以上的「海晶少女」怪兽的连接素材被送去墓地的场合才能发动。从卡组把1张「海晶少女」卡送去墓地。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261111-1-marincess-overflow.webp" alt="Marincess Overflow" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Marincess Overflow</h3>
+          <div class="cn">海晶少女神流</div>
+          <div class="meta">通常陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">自己场上有连接3以上的「海晶少女」怪兽的场合，这张卡可以从手牌发动。<br>①：以场上最多为自己场上的「海晶少女」连接怪兽数量的魔法·陷阱卡为对象才能发动。那些卡破坏。<br>②：可以把这张卡从墓地除外发动。把自己场上1只连接3以上的「海晶少女」连接怪兽送去墓地，那之后可以从手牌·墓地选1只水族仪式怪兽特殊召唤（这个特殊召唤当作仪式召唤）。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-10">
+    <div class="dayhead"><h3>2026.11.10</h3><span class="wk">周二</span><span class="sum">新 4</span></div>
+    <section class="sec"><h3>新卡<span>4 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261110-obelisk-pharaoh-memory.jpg" alt="Obelisk the Tormentor, the Pharaoh&#x27;s Memory" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>Obelisk the Tormentor, the Pharaoh&#x27;s Memory</h3>
+          <div class="cn">欧贝利斯克的巨神兵・法老之记忆（暂译）</div>
+          <div class="meta">等级10 · 神属性 · 幻神兽族 · 效果怪兽 · ATK 4000 / DEF 4000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。只能通过自身效果特殊召唤。这个卡名的效果1场决斗中只能使用1次。<br>①：自己抽到这张卡时，或者对手怪兽宣言直接攻击时，可以把这张卡从手牌公开发动。从自己墓地尽可能特殊召唤这个回合被破坏的怪兽，然后尽可能解放怪兽，并特殊召唤这张卡。这个效果解放了3只以上怪兽的场合，再尽可能破坏对手场上的怪兽，那之后对手的基本分减半。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261110-1-enhanced-counter.webp" alt="Enhanced Counter" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>Enhanced Counter</h3>
+          <div class="cn">强化反击（暂译）</div>
+          <div class="meta">通常陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：从以下效果中选择1个发动。<br>●要让自己的卡或效果给自己造成伤害的场合才能发动。那个伤害变成0。那个效果处理完毕后，自己场上1只表侧表示怪兽的攻击力上升相当于那个伤害的数值。<br>●自己的怪兽和对手怪兽进行战斗的伤害计算时才能发动。那只进行战斗的自己怪兽的攻击力只在伤害计算时上升相当于那只对手怪兽攻击力的数值。<br>●自己受到战斗伤害或效果伤害时才能发动。给对手造成相当于自己受到的伤害的数值的伤害。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MVB1-20261110-2-dragon-s-orb.webp" alt="Dragon&#x27;s Orb" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
+          <h3>Dragon&#x27;s Orb</h3>
+          <div class="cn">龙之宝玉（暂译）</div>
+          <div class="meta">通常陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②效果1回合只能使用1次。<br>①：这个回合，自己场上的龙族怪兽发动的效果及其发动不会被无效化。<br>②：自己场上有通常怪兽或者效果被无效化的龙族怪兽的场合，可以把这张卡从墓地除外发动。从卡组把2只攻击力·守备力相同、卡名不同的龙族怪兽加入手牌。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/TFGX-20261110-0-arcana-force-viii-the-strength.webp" alt="Arcana Force VIII - The Strength" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">TFGX</span></div>
+          <h3>Arcana Force VIII - The Strength</h3>
+          <div class="cn">秘仪之力VIII－力量（暂译）</div>
+          <div class="meta">等级5 · 光属性 · 天使族 · 效果怪兽 · ATK 1800 / DEF 1800</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①效果1回合只能使用1次。<br>①：场上有持有投掷硬币效果的卡存在的场合才能发动。把这张卡从手牌特殊召唤。<br>②：这张卡召唤·特殊召唤成功时发动。投掷1次硬币。<br>●正面：得到对手场上1只怪兽的控制权。<br>●反面：把自己场上1只其他怪兽的控制权转移给对手。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/TFGX/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-09">
+    <div class="dayhead"><h3>2026.11.09</h3><span class="wk">周一</span><span class="sum">新 8</span></div>
+    <section class="sec"><h3>新卡<span>8 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/27PR-20261109-0-minjal-khery-hebet.webp" alt="Minjal Khery Hebet" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
+          <h3>Minjal Khery Hebet</h3>
+          <div class="cn">米恩贾尔・凯瑞・赫贝特（暂译）</div>
+          <div class="meta">等级6 · 暗属性 · 不死族 · 通常怪兽 · ATK 1900 / DEF 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">记录这个世界的一切，并对前往冥府的灵魂作出裁决。其宣判之声听来像「咕哇哇」。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/27PR-20261109-1-black-shasta.webp" alt="Black Shasta" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
+          <h3>Black Shasta</h3>
+          <div class="cn">黑色沙斯塔（暂译）</div>
+          <div class="meta">等级6 · 水属性 · 恐龙族 · 效果怪兽 · ATK 1200 / DEF 1200</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：这张卡在手牌，自己场上有通常怪兽或恐龙族怪兽的场合才能发动，把这张卡特殊召唤。<br>②：这张卡被战斗或卡的效果破坏送去墓地的场合，可以作为装备魔法卡给场上1只表侧表示怪兽装备，得到以下效果。<br>● 装备怪兽的攻击力下降2400。<br>● 装备怪兽原本攻击力在2500以上的场合，装备怪兽不能发动效果。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/27PR-20261109-2-craydeath-the-four-dimensional-dragon.webp" alt="Craydeath the Four-Dimensional Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
+          <h3>Craydeath the Four-Dimensional Dragon</h3>
+          <div class="cn">四维龙 克雷戴斯（暂译）</div>
+          <div class="meta">等级8 · 暗属性 · 龙族 · 同调效果怪兽 · ATK 2400 / DEF 2400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">协调＋协调以外的怪兽1只以上<br>①：把自己手牌最多4张卡除外，之后按除外的数量适用以下效果（这张卡的效果1回合各能使用1次）。<br>● 1张：从手牌把1只等级4以下的怪兽特殊召唤。<br>● 2张：把场上1只等级4以下的怪兽除外。<br>● 3张：从卡组把1只暗属性怪兽送去墓地。<br>● 4张：下次自己的抽卡阶段，正常抽卡抽5张而不是1张。<br>②：每回合第4次攻击宣言时才能发动，这张卡的攻击力变成4000。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/27PR-20261109-3-triad-proteus.webp" alt="Triad Proteus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
+          <h3>Triad Proteus</h3>
+          <div class="cn">三相普罗透斯（暂译）</div>
+          <div class="meta">连接2 · 地属性 · 岩石族 · 连接效果怪兽 · ATK 1500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">连接素材：效果怪兽2只<br>这张卡的①效果1回合只能使用1次。<br>①：这张卡特殊召唤成功的场合，丢弃1张手牌才能发动，根据丢弃的卡的种类（怪兽·魔法·陷阱）得到以下效果。<br>● 怪兽：这张卡的攻击力上升800。<br>● 魔法：自己场上的怪兽被卡的效果破坏的场合，可以作为代替把这张卡破坏。<br>● 陷阱：1回合1次，怪兽特殊召唤到这张卡连接指向的区域的场合才能发动，把这张卡连接指向的怪兽全部破坏。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/27PR-20261109-4-finger-game.webp" alt="Finger Game" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
+          <h3>Finger Game</h3>
+          <div class="cn">手指游戏（暂译）</div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「Finger Game」1回合只能发动1张。<br>①：双方各自把卡组2张卡按任意顺序放到卡组最上面，之后各自宣言0到4的数字，各自翻开卡组最上面2张。宣言的数字与翻开的4张中怪兽数量相同的玩家，把翻开的卡中1张加入手牌，另1张放到卡组最下面；数字不同的玩家把翻开的卡按任意顺序放到卡组最下面。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/CH03-20261109-0-dunamis-magistus.webp" alt="Dunamis Magistus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
+          <h3>Dunamis Magistus</h3>
+          <div class="cn">神灵的来临<span class="arch">字段 伟魔</span></div>
+          <div class="meta">速攻魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：以自己场上1张融合·同调·超量·连接怪兽卡为对象才能发动，那张卡返回额外卡组，那之后可以从额外卡组把与那张卡相同种类（融合·同调·超量·连接）的1只「Magistus」怪兽特殊召唤。<br>②：自己的主要阶段，把自己墓地的这张卡除外，以自己场上1只超量怪兽为对象才能发动，从卡组选1只「Magistus」怪兽作为XYZ素材给那只怪兽。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/CH03-20261109-1-endymion-the-lord-of-magistus.webp" alt="Endymion, the Lord of Magistus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
+          <h3>Endymion, the Lord of Magistus</h3>
+          <div class="cn">圣魔之贤王 恩底弥翁<span class="arch">字段 伟魔</span></div>
+          <div class="meta">等级7 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 2700 / DEF 1700</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">【灵摆效果】这张卡的②灵摆效果1回合只能使用1次。<br>①：每次魔法卡发动，那个效果处理时给这张卡放置1个魔法指示物。<br>②：自己的主要阶段才能发动，把这张卡破坏，从卡组把1只等级7以外的「Magistus」或「Endymion」怪兽加入手牌。<br>【怪兽效果】这张卡不能通常召唤。把自己场上1张表侧表示的魔法卡除外，才能从手牌·额外卡组特殊召唤。这个方式特殊召唤「Endymion, the Lord of Magistus」1回合只能1次。<br>①：这张卡装备有装备卡的场合，不会被战斗和卡的效果破坏。<br>②：这张卡攻击的伤害步骤结束时，把自己场上1张表侧表示的魔法卡除外，或把自己场上3个魔法指示物取除才能发动，这张卡的攻击力上升500，且可以再攻击1次。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/CH03-20261109-2-wisprath-magistus.webp" alt="Wisprath Magistus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
+          <h3>Wisprath Magistus</h3>
+          <div class="cn">绝火的祆威<span class="arch">字段 伟魔</span></div>
+          <div class="meta">速攻魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合只能使用其中1个，且1回合只能使用1次。<br>①：以自己场上1只「Magistus」怪兽或魔法师族怪兽和对手场上1只表侧表示怪兽为对象才能发动，把后者的怪兽当作攻击力上升500的装备魔法卡给前者的怪兽装备。<br>②：自己的主要阶段，这张卡在墓地存在的场合，以自己墓地1只融合·同调·超量·连接怪兽为对象才能发动，那只怪兽和这张卡洗回卡组。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-07">
+    <div class="dayhead"><h3>2026.11.07</h3><span class="wk">周六</span><span class="sum">新 1</span></div>
+    <section class="sec"><h3>新卡<span>1 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/VJMP-20261107-0-b-l-a-c-k-parfait.jpg" alt="B.L.A.C.K. Parfait" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">VJMP</span></div>
+          <h3>B.L.A.C.K. Parfait</h3>
+          <div class="cn">莓柠苹巧奇之黑芭菲</div>
+          <div class="meta">永续魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①效果1回合只能使用1次。<br>①：自己的主要阶段才能发动，从卡组把1只「Magician Girl」怪兽加入手牌。<br>②：对手通常召唤·特殊召唤怪兽的场合才能发动，从手牌把1只属性与自己场上怪兽都不同的「Magician Girl」怪兽特殊召唤；那之后自己场上有「Dark Magician Girl」的场合，可以把场上这张卡以外的1张表侧表示的卡的效果无效，直到结束阶段。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-7-2026/VJMP/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-11-04">
+    <div class="dayhead"><h3>2026.11.04</h3><span class="wk">周三</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261104-0-cubic-dimension.jpg" alt="Cubic Dimension" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Cubic Dimension</h3>
+          <div class="cn">方界领域<span class="arch">字段 方界</span></div>
+          <div class="meta">场地魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「Cubic Dimension」1回合只能发动1张。<br>①：这张卡发动时，从卡组把1只等级4以下的「Cubic」怪兽加入手牌。<br>②：双方不会受到怪兽之间战斗造成的伤害。<br>③：1回合1次，从手牌把1只「Cubic」怪兽无视召唤条件特殊召唤。<br>④：怪兽被战斗破坏的场合，被破坏怪兽的控制者受到那只怪兽原本攻击力数值的伤害。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-4-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261104-1-cubic-defense.jpg" alt="Cubic Defense" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Cubic Defense</h3>
+          <div class="cn">方界防阵<span class="arch">字段 方界</span></div>
+          <div class="meta">反击陷阱</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：对手怪兽攻击宣言时才能发动，那个攻击无效，那之后可以从手牌·卡组把最多2只「Cubic」怪兽无视召唤条件特殊召唤。<br>②：把自己墓地的这张卡除外，以自己场上1张「Cubic」卡为对象才能发动；这个回合，对手以那张卡为对象发动的卡或效果无效。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-4-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-31">
+    <div class="dayhead"><h3>2026.10.31</h3><span class="wk">周六</span><span class="sum">新 5</span></div>
+    <section class="sec"><h3>新卡<span>5 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261031-0-ghostrick-lich.webp" alt="Ghostrick Lich" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Lich</h3>
+          <div class="cn">鬼计巫妖<span class="arch">字段 鬼计</span></div>
+          <div class="meta">等级3 · 暗属性 · 不死族 · 效果怪兽 · ATK 1500 / DEF 600</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">自己场上没有「Ghostrick」怪兽的场合，这张卡不能通常召唤。这张卡的①效果1回合只能使用1次。<br>①：这张卡通常召唤成功或翻转的场合才能发动，从卡组选1张「Ghostrick」速攻魔法卡或通常陷阱卡盖放（这张卡可以在本回合发动）；这个回合，自己只能特殊召唤暗属性怪兽。<br>②：1回合1次，把这张卡变成里侧守备表示。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261031-1-ghostrick-yoko.webp" alt="Ghostrick Yoko" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Yoko</h3>
+          <div class="cn">鬼计妖狐<span class="arch">字段 鬼计</span></div>
+          <div class="meta">阶级2 · 暗属性 · 魔法师族 · 超量效果怪兽 · ATK 900 / DEF 900</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">等级2的「Ghostrick」怪兽2只<br>自己从额外卡组1回合只能特殊召唤1次「Ghostrick Yoko」。<br>也可以把自己场上1只带有等级的里侧守备表示「Ghostrick」怪兽当作XYZ召唤。<br>①：这张卡不会被对手的卡的效果破坏。<br>②：1回合1次，把这张卡1个XYZ素材取除才能发动，从卡组把1只「Ghostrick」怪兽特殊召唤；这个回合，自己只能特殊召唤暗属性怪兽。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261031-2-ghostrick-master-alucard.webp" alt="Ghostrick Master Alucard" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Master Alucard</h3>
+          <div class="cn">鬼计妖魔之主 阿鲁卡德<span class="arch">字段 鬼计</span></div>
+          <div class="meta">阶级6 · 暗属性 · 不死族 · 超量效果怪兽 · ATK 2800 / DEF 2600</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">等级6的怪兽3只<br>也可以丢弃1张「Ghostrick」卡，把自己场上的「Ghostrick Alucard」当作XYZ召唤（把它的XYZ素材转给这张卡）。这张卡不能作为XYZ召唤的素材。<br>①：这张卡不能变成里侧守备表示。<br>②：1回合1次（快速效果），把这张卡1个XYZ素材取除才能发动，把对手场上的里侧表示的卡全部破坏。<br>③：魔法·陷阱卡发动时（快速效果），把这张卡2个XYZ素材取除才能发动，那个发动无效，那张卡盖放。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261031-3-ghostrick-garden.webp" alt="Ghostrick Garden" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Garden</h3>
+          <div class="cn">鬼计花园<span class="arch">字段 鬼计</span></div>
+          <div class="meta">场地魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「Ghostrick Garden」1回合只能发动1张。<br>①：这张卡在场上表侧表示存在期间1次，从卡组把1只「Ghostrick」怪兽加入手牌。<br>②：怪兽被对手的卡的效果送去墓地的场合，从以下效果中选1个发动。<br>● 把自己场上1只表侧表示或里侧表示的「Ghostrick」怪兽变成表侧或里侧守备表示。<br>● 把自己卡组最上面1张卡作为XYZ素材给自场上1只「Ghostrick」XYZ怪兽。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/RV02-20261031-4-ghostrick-art.webp" alt="Ghostrick Art" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
+          <h3>Ghostrick Art</h3>
+          <div class="cn">鬼计艺术<span class="arch">字段 鬼计</span></div>
+          <div class="meta">速攻魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：把自己手牌·场上最多2只「Ghostrick」怪兽解放，那之后从卡组把那个数量、卡名互不相同的「Ghostrick」怪兽以表侧表示或里侧守备表示特殊召唤；这个回合，自己只能特殊召唤暗属性怪兽。<br>②：自己的主要阶段，把自己墓地的这张卡除外才能发动，把自己场上1只里侧守备表示的「Ghostrick」怪兽变成表侧守备表示。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-23">
+    <div class="dayhead"><h3>2026.10.23</h3><span class="wk">周五</span><span class="sum">新 1</span></div>
+    <section class="sec"><h3>新卡<span>1 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261023-0-nightmare-twinkle.webp" alt="Nightmare Twinkle" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Nightmare Twinkle</h3>
+          <div class="cn">幻惑的绮罗星</div>
+          <div class="meta">等级4 · 光属性 · 幻想魔族 · 效果怪兽 · ATK 1700 / DEF 1700</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①效果1回合只能使用1次。<br>①：这张卡通常召唤·特殊召唤成功的场合才能发动，从卡组把1只等级7以下的幻想魔族怪兽特殊召唤（「Nightmare Twinkle」除外），那只怪兽在结束阶段返回手牌。<br>②：这张卡和怪兽进行战斗的场合，双方怪兽不会被那次战斗破坏。<br>③：1回合1次，这张卡进行过战斗的伤害步骤结束时才能发动，把场上全部怪兽的表示形式变更。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-23-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-22">
+    <div class="dayhead"><h3>2026.10.22</h3><span class="wk">周四</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261022-0-invincible-rocket-warrior.webp" alt="Invincible Rocket Warrior" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Invincible Rocket Warrior</h3>
+          <div class="cn">无敌的火箭战士</div>
+          <div class="meta">等级4 · 光属性 · 战士族 · 效果怪兽 · ATK 1500 / DEF 1300</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①③效果1回合各能使用1次。<br>①：从卡组把1张「Dark Time Wizard」相关的魔法·陷阱卡送去墓地才能发动，从手牌把这张卡特殊召唤，那之后，可以让对手场上1只怪兽的攻击力下降1500。这个回合，自己从额外卡组只能特殊召唤融合怪兽。<br>②：这张卡不会被卡的效果破坏。<br>③：这张卡攻击宣言时才能发动，从卡组把1只等级4的战士族怪兽加入手牌。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-22-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261022-1-the-legendary-insect-queen.webp" alt="The Legendary Insect Queen" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>The Legendary Insect Queen</h3>
+          <div class="cn">幻之昆虫女王</div>
+          <div class="meta">等级8 · 地属性 · 昆虫族 · 融合效果怪兽 · ATK 2600 / DEF 2400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">融合素材：「Dark Time Wizard」相关的怪兽2只，或等级1的地属性衍生物<br>这张卡只能以融合召唤，或把上述怪兽解放从额外卡组特殊召唤。无论哪种方式，自己1回合只能特殊召唤1次「The Legendary Insect Queen」。<br>①：这张卡特殊召唤成功的场合才能发动，把自己墓地的或被除外的「Dark Time Wizard」相关的卡最多2张加入手牌。<br>②：对手不能以自己场上「Dark Time Wizard」相关的其他卡为对象把卡的效果发动。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-22-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-21">
+    <div class="dayhead"><h3>2026.10.21</h3><span class="wk">周三</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261021-0-number-96-dark-manipulator.webp" alt="Number 96: Dark Manipulator" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Number 96: Dark Manipulator</h3>
+          <div class="cn">No.96 黑偶<span class="arch">字段 No.</span></div>
+          <div class="meta">阶级2 · 暗属性 · 恶魔族 · 超量效果怪兽 · ATK 100 / DEF 1000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">等级2的暗属性怪兽3只<br>这张卡的①②效果1回合各能使用1次。<br>①：把这张卡1个XYZ素材取除才能发动，这张卡的攻击力上升对手场上全部怪兽原本攻击力合计的数值。<br>②：对手把卡的效果发动时（快速效果），把带有XYZ素材的这张卡送去墓地才能发动，从自己墓地按这张卡持有的XYZ素材数量把「Umbral Horror」或「Malicevorous」怪兽特殊召唤。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-21-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261021-1-chaos-barian-s-change.webp" alt="Chaos Barian&#x27;s Change" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Chaos Barian&#x27;s Change</h3>
+          <div class="cn">混沌异晶人的变身</div>
+          <div class="meta">通常魔法</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合只能使用其中1个，且1回合只能使用1次。<br>①：以自己场上1只「Masquerade」XYZ怪兽为对象才能发动，从额外卡组把比那只怪兽阶级高1阶或低2阶的1只「Number」怪兽当作XYZ召唤特殊召唤（把那只怪兽持有的XYZ素材转给这张卡）。<br>②：把自己墓地的这张卡除外，以自己墓地3只「Umbral Horror」怪兽或「Masquerade」XYZ怪兽为对象才能发动，那些卡按任意顺序回到卡组最下面，那之后，自己抽1张卡。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-21-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-20">
+    <div class="dayhead"><h3>2026.10.20</h3><span class="wk">周二</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261020-0-ashtrata-tamayori.webp" alt="Ashtrata Tamayori" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Ashtrata Tamayori</h3>
+          <div class="cn">鬼神童鸱 玉依<span class="arch">字段 鬼神</span></div>
+          <div class="meta">等级1 · 炎属性 · 天使族 · 协调效果怪兽 · ATK 0 / DEF 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：这张卡通常召唤·特殊召唤成功的场合才能发动，从卡组把1只「Ashtra」协调以外的怪兽守备表示特殊召唤，那之后，可以把自场上1只表侧表示怪兽变成里侧守备表示。这个回合，自己从额外卡组的特殊召唤只能用等级1的协调进行同调召唤。<br>②：自己场上的「Ashtra」卡或里侧表示的卡被卡的效果破坏的场合，可以作为代替把自己墓地的这张卡除外。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-20-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261020-1-ashtrama-yoami.webp" alt="Ashtrama Yoami" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Ashtrama Yoami</h3>
+          <div class="cn">鬼神 夜魅<span class="arch">字段 鬼神</span></div>
+          <div class="meta">等级8 · 风属性 · 魔法师族 · 同调效果怪兽 · ATK 2400 / DEF 3000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">协调＋协调以外的怪兽1只以上<br>这张卡的①②效果1回合各能使用1次。<br>①：这张卡特殊召唤成功的场合，或者从场上送去墓地的场合才能发动，从卡组把1张「Ashtra」陷阱卡加入手牌或盖放。<br>②：自己墓地有陷阱卡的场合才能发动，把场上里侧表示的卡尽可能多地返回手牌，那之后，自己墓地有5张以上陷阱卡的场合，可以把对手场上的卡全部返回手牌。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-20-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+  <div class="dayblock" id="d-ocg-2026-10-19">
+    <div class="dayhead"><h3>2026.10.19</h3><span class="wk">周一</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261019-0-rampant-wings-of-atlantis.webp" alt="Rampant Wings of Atlantis" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Rampant Wings of Atlantis</h3>
+          <div class="cn">亚特兰蒂斯的暴翼</div>
+          <div class="meta">等级5 · 水属性 · 海龙族 · 效果怪兽 · ATK 2000 / DEF 2400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡的①③效果1回合各能使用1次。<br>①：从手牌把这张卡、以及从手牌或自己场上表侧表示的卡中把1张魔法·陷阱卡或「海」送去墓地，以对手场上1张卡为对象才能发动，把那张卡送去墓地。<br>②：这张卡在场上存在的场合，卡名当作「海」使用。<br>③：自己场上有「Atlantis, City of the Sea Dragon」的场合，把自己墓地的这张卡除外才能发动，从手牌·卡组把1只等级4以下的海龙族怪兽特殊召唤。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-19-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/IMPH-20261019-1-codaedalus.webp" alt="Codaedalus" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
+          <h3>Codaedalus</h3>
+          <div class="cn">科泰达路斯</div>
+          <div class="meta">连接2 · 水属性 · 海龙族 · 连接效果怪兽 · ATK 1400</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">连接素材：水属性怪兽2只<br>自己1回合只能特殊召唤1次「Codaedalus」。<br>①：这张卡连接召唤成功的场合才能发动，这个回合的结束阶段，把自己墓地1张「Atlantis, City of the Sea Dragon」相关的卡（「Codaelus」除外）加入手牌。<br>②：这张卡在场上存在的场合，卡名当作「海」使用。<br>③：1回合1次，把自己场上1张表侧表示的「海」送去墓地才能发动，把场上最多2张魔法·陷阱卡送去墓地。</p></details>
+          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-19-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article></div></section>
+  </div>
+</section>
+<section class="zone" id="z-md">
+  <div class="zonehead"><h2>MD 新卡区</h2><span class="zmeta">5 天 · 共 132 张</span></div>
+  <div class="days"><span class="lab">日期</span><a class="day active" href="#d-md-2026-12-04">12-04</a><a class="day " href="#d-md-2026-11-24">11-24</a><a class="day " href="#d-md-2026-11-19">11-19</a><a class="day " href="#d-md-2026-11-05">11-05</a><a class="day " href="#d-md-2026-10-30">10-30</a></div>
+  
+  <div class="dayblock" id="d-md-2026-12-04">
+    <div class="dayhead"><h3>2026.12.04</h3><span class="wk">周五</span><span class="sum">新 46</span></div>
+    <section class="sec"><h3>新卡<span>46 张</span></h3><div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="images/MD-74665150.jpg" alt="Decode Talker Integration" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Decode Talker Integration</h3>
+          <div class="cn">解码语者・整合</div>
+          <div class="meta">连接3 · 暗属性 · 电子界族 · 连接怪兽 · ATK 2300</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">效果怪兽2只以上
+<br>这个卡名的②的效果1回合只能使用1次。
+<br>①：只要这张卡在额外怪兽区域存在，这张卡的攻击力上升这张卡以外的双方的场上·墓地的连接怪兽数量×500，对方不能把这张卡作为效果的对象。
+<br>②：自己·对方回合，把这张卡所连接区1只自己怪兽解放才能发动。从额外卡组把1只电子界族怪兽送去墓地。这个回合，这张卡在同1次的战斗阶段中最多2次可以向怪兽攻击。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-37458564.jpg" alt="Cyberse Contract Witch" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Cyberse Contract Witch</h3>
+          <div class="cn">电子界契约女巫</div>
+          <div class="meta">连接2 · 暗属性 · 电子界族 · 连接怪兽 · ATK 800</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">相同种族的怪兽2只
+<br>这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡连接召唤的场合或者这张卡所连接区有怪兽特殊召唤的场合，从自己的手卡·场上（表侧表示）把1张魔法卡送去墓地才能发动。从卡组把1只仪式怪兽加入手卡。
+<br>②：以这张卡所连接区1只仪式·融合·同调·超量怪兽为对象才能发动。和那只怪兽是种类（仪式·融合·同调·超量）不同并是种族相同的1只怪兽从自己墓地特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-94014327.jpg" alt="Unchained Firelord of Yama" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Firelord of Yama</h3>
+          <div class="cn">破械焰魔天 阎魔</div>
+          <div class="meta">连接4 · 暗属性 · 恶魔族 · 连接怪兽 · ATK 3000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">包含「破械神」怪兽的怪兽2只以上
+<br>这个卡名的①②的效果1回合各能使用1次。
+<br>①：自己结束阶段，以这个回合被破坏的自己墓地最多2只恶魔族怪兽为对象才能发动。那些怪兽特殊召唤。只要这个效果特殊召唤的怪兽在自己场上表侧表示存在，自己不是恶魔族怪兽不能特殊召唤。
+<br>②：场上的这张卡被战斗·效果破坏的场合，可以作为代替把自己或对方的场上1张表侧表示卡破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-5833929.jpg" alt="Melffy Godmommy" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Melffy Godmommy</h3>
+          <div class="cn">梅尔菲教母・玛咪</div>
+          <div class="meta">阶级2 · 地属性 · 兽族 · ATK 0 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">兽族2星怪兽×3只以上
+<br>「童话动物教母·妈咪」1回合1次也能在自己场上的「童话动物·妈咪」上面重叠来超量召唤。
+<br>①：这张卡特殊召唤的场合才能发动。从自己的卡组·墓地把1张「童话动物」魔法·陷阱卡加入手卡。
+<br>②：这张卡的攻击力上升这张卡作为超量素材中的「童话动物」怪兽的攻击力·守备力的合计数值。
+<br>③：把这张卡5个超量素材取除才能发动。对方场上的卡全部回到手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-44001993.jpg" alt="Magician of Dark Chaos - Black Chaos" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Magician of Dark Chaos - Black Chaos</h3>
+          <div class="cn">黑色混元之魔术师 黑暗混沌</div>
+          <div class="meta">等级8 · 暗属性 · 魔法师族 · 仪式效果怪兽 · ATK 2800 / DEF 2600</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「光与暗的仪式」降临
+<br>这个卡名的①③的效果1回合各能使用1次。
+<br>①：这张卡特殊召唤的场合才能发动。从自己墓地把1张魔法卡加入手卡。
+<br>②：只要这张卡在怪兽区域存在，自己场上的魔法·陷阱卡不会被对方的效果破坏，不能用对方的效果除外，这张卡不受除以这张卡为对象的效果以外的对方发动的效果影响。
+<br>③：以对方场上1张卡为对象才能发动。那张卡里侧除外。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-70405001.jpg" alt="Black Luster Soldier - Soldier of Light and Darkness" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Black Luster Soldier - Soldier of Light and Darkness</h3>
+          <div class="cn">光与暗的战士 混沌士兵</div>
+          <div class="meta">等级8 · 地属性 · 战士族 · 仪式效果怪兽 · ATK 3000 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「光与暗的仪式」降临
+<br>这个卡名的①③的效果1回合各能使用1次。
+<br>①：这张卡特殊召唤的场合，以对方场上1张卡为对象才能发动。那张卡除外。
+<br>②：这张卡只要在怪兽区域存在，不会被战斗破坏，不受除以这张卡为对象的效果以外的对方发动的效果影响。
+<br>③：这张卡战斗破坏对方怪兽时才能发动。这张卡的攻击力上升1500，只再1次可以继续攻击。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-98684220.jpg" alt="Black Chaos" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Black Chaos</h3>
+          <div class="cn">超魔剑士 黑暗混沌</div>
+          <div class="meta">等级8 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 3000 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。「超魔剑士 黑混沌」1回合1次在从自己的手卡·墓地让1只魔法师族·战士族的仪式怪兽回到卡组的场合才能特殊召唤。
+<br>①：把这张卡从手卡丢弃才能发动。从自己的卡组·墓地把有「光与暗的仪式」的卡名记述的1张永续陷阱卡在自己场上表侧表示放置。
+<br>②：只要自己墓地有仪式魔法卡存在，这张卡不受对方发动的效果影响。
+<br>③：1回合1次，自己主要阶段才能发动。对方场上2张卡除外。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-97462632.jpg" alt="Griffoh" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Griffoh</h3>
+          <div class="cn">咕里佛</div>
+          <div class="meta">等级1 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 300 / DEF 200</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①的效果1回合只能使用1次。
+<br>①：自己·对方回合，可以把这张卡从手卡丢弃，从以下效果选择1个发动。
+<br>●这个回合，自己受到的战斗·效果伤害只有1次变成0。
+<br>●从卡组把有「光与暗的仪式」的卡名记述的1张速攻魔法·陷阱卡在自己场上盖放。这个效果盖放的卡在盖放的回合也能发动。
+<br>②：8星仪式怪兽1只仪式召唤的场合，可以由这1张卡作为仪式召唤需要的数值的解放使用。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-46955132.jpg" alt="Melffy Rabbys" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Melffy Rabbys</h3>
+          <div class="cn">梅尔菲・拉比好朋友</div>
+          <div class="meta">等级2 · 地属性 · 兽族 · 协调怪兽 · ATK 300 / DEF 100</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合只能有1次使用其中任意1个。
+<br>①：对方把怪兽召唤·特殊召唤的场合才能发动。这张卡从手卡特殊召唤。那之后，可以把自己的手卡·场上的怪兽作为融合素材，把1只「童话动物」融合怪兽融合召唤。
+<br>②：这张卡召唤·特殊召唤的场合才能发动。从卡组把1只「童话动物」怪兽加入手卡。这个效果把通常怪兽加入手卡的场合，可以再从手卡把兽族怪兽任意数量特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-31531914.jpg" alt="Unchained Oni of Shyma" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Oni of Shyma</h3>
+          <div class="cn">破械式鬼 修摩</div>
+          <div class="meta">等级4 · 水属性 · 恶魔族 · 效果怪兽 · ATK 1500 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡召唤的场合才能发动。除「破械式鬼 斯玛」外的1只4星以下的「破械」怪兽从卡组特殊召唤。那之后，自己场上1张卡破坏。这个回合，自己不是恶魔族怪兽不能特殊召唤。
+<br>②：场上的这张卡被战斗或者「破械式鬼 斯玛」以外的卡的效果破坏的场合才能发动。从手卡·卡组把「破械式鬼 斯玛」以外的1只「破械」怪兽特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-33599853.jpg" alt="Light and Darkness Ritual" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Light and Darkness Ritual</h3>
+          <div class="cn">光与暗的仪式</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②的效果1回合只能使用1次。
+<br>①：等级合计直到变成仪式召唤的怪兽的等级以上为止，把自己的手卡·场上的怪兽解放或者作为解放的代替而把自己墓地的怪兽除外，从手卡把「黑色混沌之魔术师 黑混沌」或「光与暗之战士 混沌战士」仪式召唤。
+<br>②：这张卡在墓地存在的场合才能发动。把有「光与暗的仪式」的卡名记述的1张卡和这张卡从自己墓地加入手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-67803035.jpg" alt="Reincarnation of the Unchained" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Reincarnation of the Unchained</h3>
+          <div class="cn">破械转生</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡在1回合只能发动1张。
+<br>①：作为这张卡的发动时的效果处理，可以从卡组把1张「破械转生」以外的「破械」魔法卡或「双王之械」加入手卡。
+<br>②：1回合1次，以「破械转生」以外的自己墓地最多3张「破械」卡为对象才能发动。那些卡回到卡组。那之后，可以把最多有回去数量的自己场上的其他卡破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-13203964.jpg" alt="Perfectron Hydradrive Dragon" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Perfectron Hydradrive Dragon</h3>
+          <div class="cn">完美智能・海德拉驱动龙<span class="arch">字段 完美智能</span></div>
+          <div class="meta">连接5 · 地属性 · 电子界族 · 连接怪兽 · ATK 5000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">连接怪兽1只以上
+<br>①：这张卡连接召唤的场合或者这张卡进行战斗的伤害步骤结束时发动。对方场上的怪兽全部破坏。那之后，给与对方为自己墓地的连接怪兽数量×300伤害。
+<br>②：这张卡只要在怪兽区域存在，属性也当作「光」「水」「炎」「风」使用，不受和自身相同属性的怪兽发动的效果影响。
+<br>③：攻击力1000以上的这张卡被战斗·效果破坏的场合，可以作为代替把这张卡的攻击力变成下降1000的数值。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-7594154.jpg" alt="Zenna&#x27;s Deceiving Doll Maidens" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Zenna&#x27;s Deceiving Doll Maidens</h3>
+          <div class="cn">禅那乃追傩戏姬</div>
+          <div class="meta">连接5 · 暗属性 · 机械族 · 连接怪兽 · ATK 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">效果怪兽2只以上
+<br>这张卡连接召唤的场合，手卡1只怪兽也能作为连接素材。这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡连接召唤的场合才能发动。从卡组把1只怪兽送去墓地。只用自己场上的怪兽为素材作连接召唤的场合，也能从额外卡组选送去墓地的怪兽。
+<br>②：这张卡从场上送去墓地的场合，下次的自己准备阶段才能发动。从自己墓地把1只怪兽加入手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-21419436.jpg" alt="Unchained Soul of Abominable Rage" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Soul of Abominable Rage</h3>
+          <div class="cn">破械神双 拉基安</div>
+          <div class="meta">连接3 · 暗属性 · 恶魔族 · 连接怪兽 · ATK 2100</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">包含恶魔族怪兽的怪兽2只以上
+<br>这个卡名的①②的效果1回合各能使用1次。
+<br>①：对方把怪兽表侧表示特殊召唤的场合，以那之内的1只为对象才能发动。自己场上1只恶魔族怪兽破坏，作为对象的怪兽的效果直到回合结束时无效。
+<br>②：自己场上有连接4以上的「破械」连接怪兽存在，场上的怪兽的效果发动时，把墓地的这张卡除外才能发动。那只把效果发动的怪兽破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-79561872.jpg" alt="Melffys&#x27; Joyful Surprise" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Melffys&#x27; Joyful Surprise</h3>
+          <div class="cn">怦然期待的梅尔菲们</div>
+          <div class="meta">等级4 · 地属性 · 兽族 · 融合怪兽 · ATK 0 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「童话动物」怪兽＋兽族怪兽
+<br>这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡融合召唤的场合，以自己场上的「童话动物」卡和对方场上的卡各相同数量为对象才能发动。那些卡回到手卡。
+<br>②：对方把怪兽召唤·特殊召唤的场合或者这张卡被选择作为对方怪兽的攻击对象的场合，以自己墓地1只兽族怪兽为对象才能发动。这张卡的等级下降2星，作为对象的怪兽特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-64865.jpg" alt="Cyberse Code Magician" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Cyberse Code Magician</h3>
+          <div class="cn">电子界代码魔术师</div>
+          <div class="meta">等级7 · 暗属性 · 电子界族 · 仪式效果怪兽 · ATK 2500 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">「电脑网仪式」降临
+<br>这个卡名的①②的效果1回合各能使用1次。
+<br>①：把自己场上的连接怪兽作为电子界族连接怪兽的连接素材的场合，手卡的这张卡也能作为连接素材。
+<br>②：这张卡从手卡·场上送去墓地的场合才能发动。从卡组把1只电子界族怪兽送去墓地。仪式召唤的这张卡被送去墓地的场合，也能不从卡组送去墓地特殊召唤。这个回合，自己不是电子界族怪兽不能特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-14425515.jpg" alt="Infernity Doom Slinger" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Infernity Doom Slinger</h3>
+          <div class="cn">无限狱死亡枪手</div>
+          <div class="meta">等级1 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 100 / DEF 100</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：自己主要阶段才能发动。从手卡把1只恶魔族怪兽特殊召唤。
+<br>②：自己·对方回合，自己手卡是0张的场合，把墓地的这张卡除外才能发动。对方从以下选1个，自己让那个适用。
+<br>●自己卡组最上面的卡给双方确认，怪兽的场合，这个回合，自己受到的效果伤害由对方代受。不是的场合，自己受到4000伤害。
+<br>●这个回合，自己受到的效果伤害变成0。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-24088928.jpg" alt="Skull Archfiend of Chaos" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Skull Archfiend of Chaos</h3>
+          <div class="cn">混沌之魔王－骷髅恶魔</div>
+          <div class="meta">等级6 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 2500 / DEF 1200</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡在手卡·墓地存在的场合，以除这张卡外的包含有「光与暗的仪式」的卡名记述的卡的自己·对方的墓地·除外状态（表侧）的卡合计3张为对象才能发动。那些卡用喜欢的顺序回到卡组下面，这张卡特殊召唤。
+<br>②：这张卡被送去墓地的场合，从手卡·卡组把1张仪式魔法卡送去墓地才能发动。把1只在那张卡有卡名记述的仪式怪兽从卡组加入手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-50073633.jpg" alt="Celtic Mystic" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Celtic Mystic</h3>
+          <div class="cn">精灵圣贤者</div>
+          <div class="meta">等级4 · 光属性 · 战士族 · 效果怪兽 · ATK 1400 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡召唤·特殊召唤的场合才能发动。自己手卡全部给对方观看。那之中有着有「光与暗的仪式」的卡名记述的卡的场合，自己可以抽3张。抽卡的场合，再选自己2张手卡丢弃。这个效果的发动后，直到回合结束时自己只能有1次从额外卡组把怪兽特殊召唤。
+<br>②：把这张卡解放才能发动。从手卡把有「光与暗的仪式」的卡名记述的1只仪式怪兽特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-95136979.jpg" alt="Unchained Oni of Shara" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Oni of Shara</h3>
+          <div class="cn">破械式鬼 奢罗</div>
+          <div class="meta">等级4 · 炎属性 · 恶魔族 · 效果怪兽 · ATK 1500 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：自己·对方的主要阶段，把这张卡从手卡丢弃才能发动。从手卡把1只恶魔族怪兽特殊召唤。那之后，自己场上1张卡破坏。
+<br>②：这张卡在墓地存在的状态，场上的卡被战斗或者「破械式鬼 萨拉」以外的卡的效果破坏的场合才能发动。这张卡加入手卡或特殊召唤。这个效果特殊召唤的这张卡从场上离开的场合回到卡组最下面。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-68625623.jpg" alt="Unchained Zealot - Kamra" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Zealot - Kamra</h3>
+          <div class="cn">破械冥官 迦牟罗</div>
+          <div class="meta">等级8 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 2000 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：以自己场上最多3张卡为对象才能发动。那些卡破坏，这张卡从手卡特殊召唤。那之后，破坏的卡的原本种类的以下效果各能适用。
+<br>●怪兽：自己抽1张。
+<br>●魔法：场上1只怪兽的表示形式变更。
+<br>●陷阱：场上1张其他卡破坏。
+<br>②：场上的这张卡被效果破坏的场合才能发动。场上的怪兽全部破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-73320394.jpg" alt="Evil Dark Lord - Zorc" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Evil Dark Lord - Zorc</h3>
+          <div class="cn">邪恶的魔王-佐克</div>
+          <div class="meta">等级8 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 2700 / DEF 1500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②③的效果1回合各能使用1次。
+<br>①：把包含这张卡的2张手卡丢弃才能发动。从卡组把1只恶魔族·8星怪兽加入手卡。
+<br>②：自己的恶魔族怪兽被战斗破坏时才能发动。这张卡从墓地特殊召唤。
+<br>③：自己主要阶段才能发动。掷1次骰子，出现的数目的以下效果适用。
+<br>●1～4：选对方场上1只怪兽得到控制权或破坏。
+<br>●5·6：自己场上1张卡破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-25687946.jpg" alt="Melffy Footsteps" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Melffy Footsteps</h3>
+          <div class="cn">梅尔菲摔倒倒</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡发动的回合，自己不是「童话动物」怪兽不能特殊召唤。这个卡名的②的效果1回合只能使用1次。
+<br>①：从卡组把最多4只「童话动物」怪兽加入手卡（同名卡最多1张）。那之后，变成这个回合的结束阶段。
+<br>②：把墓地的这张卡除外，以「童话动物木头人游戏」以外的自己墓地2张「童话动物」卡为对象才能发动。那之内的1张加入手卡，另1张回到卡组最下面。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-5125629.jpg" alt="Malefic Paradigm Shift" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Malefic Paradigm Shift</h3>
+          <div class="cn">Sin 范式转变</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡在1回合只能发动1张。这张卡也能把基本分支付一半从手卡发动。
+<br>①：从自己的卡组·墓地选1张「罪 世界」加入手卡或在自己的场地区域表侧表示放置。那之后，从卡组·额外卡组把1只「罪」怪兽无视召唤条件守备表示特殊召唤。那之后，对方场上有攻击力2500以上的怪兽存在的场合，对方场上的全部怪兽的攻击力直到回合结束时下降2500。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-24749710.jpg" alt="Mind Shuffle" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Mind Shuffle</h3>
+          <div class="cn">双心切换</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①的效果1回合只能使用1次，①②的效果在同一连锁上不能发动。
+<br>①：自己·对方回合可以发动。从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。那之后，选自己1张手卡丢弃。
+<br>②：对方把卡的效果发动时，让自己场上1只7星以上的怪兽回到手卡才能发动。把和回去的怪兽卡名不同的有「光与暗的仪式」的卡名记述的1只怪兽从手卡无视召唤条件特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-31114334.jpg" alt="Assault Blackwing - Kusanagi the Gathering Storm" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Assault Blackwing - Kusanagi the Gathering Storm</h3>
+          <div class="cn">强袭黑羽－丛云之草薙</div>
+          <div class="meta">等级9 · 暗属性 · 鸟兽族 · 同调怪兽 · ATK 3000 / DEF 1000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">调整＋调整以外的怪兽1只以上
+<br>①：「黑羽」怪兽为素材作同调召唤的这张卡当作调整使用。
+<br>②：这张卡同调召唤时适用。这张卡的攻击力直到回合结束时上升那些作为同调素材的同调怪兽的原本攻击力的合计数值。
+<br>③：这张卡可以向对方怪兽全部各作1次攻击，向守备表示怪兽攻击的场合，给与对方为攻击力超过那个守备力的数值的战斗伤害。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-77435268.jpg" alt="Checkker" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Checkker</h3>
+          <div class="cn">质检机</div>
+          <div class="meta">等级4 · 地属性 · 机械族 · 效果怪兽 · ATK 2000 / DEF 0</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">自己场上有怪兽存在的场合，这张卡不能召唤。这个卡名的①②的效果1回合各能使用1次。
+<br>①：把这张卡解放才能发动。攻击力和守备力的数值相同的1只机械族怪兽从卡组特殊召唤。这个效果特殊召唤的怪兽在结束阶段回到手卡。
+<br>②：把墓地的这张卡除外，丢弃1张手卡才能发动。在自己场上把1只「铁废料衍生物」（机械族·地·1星·攻/守0）特殊召唤。这衍生物不能作为融合·同调·连接召唤的素材。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-3434362.jpg" alt="Rustin Mammoth" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Rustin Mammoth</h3>
+          <div class="cn">锈铁猛犸</div>
+          <div class="meta">等级5 · 地属性 · 机械族 · 效果怪兽 · ATK 2100 / DEF 2100</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：这张卡在手卡存在的场合，连接标记合计直到5为止从额外卡组把机械族连接怪兽除外才能发动。这张卡特殊召唤。
+<br>②：以自己以及对方场上的卡各1张为对象才能发动（这张卡是和连接3以上的机械族连接怪兽连接状态的场合，这个效果在对方回合也能发动）。那些卡回到手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-43632709.jpg" alt="Cerynemesia, Mystical Beast of the Forest" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Cerynemesia, Mystical Beast of the Forest</h3>
+          <div class="cn">森之圣兽 龙面花牝鹿</div>
+          <div class="meta">等级2 · 地属性 · 兽族 · 效果怪兽 · ATK 0 / DEF 1600</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡召唤·特殊召唤的场合：可以从自己的手卡·场上（表侧表示）把1只兽族怪兽直到结束阶段以表侧除外；从自己的卡组·墓地把持有那只怪兽原本等级以下等级的1只兽族·地属性怪兽特殊召唤，那之后，对方可以从手卡把1只怪兽特殊召唤。
+<br>「森之圣兽 龙面花牝鹿」的这个效果1回合只能使用1次。
+<br>可以攻击的对方怪兽必须向自己场上攻击力最高的怪兽作出攻击。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-97818130.jpg" alt="Black Skull Dragon, the Archfiend of Unity" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Black Skull Dragon, the Archfiend of Unity</h3>
+          <div class="cn">团结之凶魔龙 黑恶魔龙</div>
+          <div class="meta">等级9 · 暗属性 · 龙族 · 效果怪兽 · ATK 3200 / DEF 2500</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤，用这张卡的效果才能特殊召唤。这个卡名的①的效果1回合只能使用1次。
+<br>①：自己·对方回合，从手卡丢弃1张速攻·仪式魔法卡才能发动。这张卡从手卡守备表示特殊召唤。
+<br>②：这张卡特殊召唤的场合才能发动。从自己的卡组·墓地把有「光与暗的仪式」的卡名记述的1张魔法·陷阱卡在自己场上盖放。
+<br>③：双方的战斗阶段开始时才能发动。对方失去800基本分，这张卡的攻击力上升800。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-77456448.jpg" alt="Spell Shattering Sword" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Spell Shattering Sword</h3>
+          <div class="cn">魔法效果之剑</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡在1回合只能发动1张。
+<br>①：可以从以下效果选择1个发动。
+<br>●对方场上的表侧表示的魔法卡全部破坏。
+<br>●以对方场上1只表侧表示怪兽为对象才能发动。选自己的手卡·墓地1张「光与暗的仪式」，给双方确认。那之后，作为对象的怪兽的攻击力变成0，效果无效化。
+<br>②：这张卡被对方破坏的场合才能发动。对方的手卡·场上1张卡破坏（从手卡是随机选）。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-68721020.jpg" alt="Malefic Force" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Malefic Force</h3>
+          <div class="cn">Sin 力量</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：以场上1只表侧表示怪兽为对象才能把这张卡发动。这张卡当作持有以下效果的装备卡使用给那只怪兽装备。
+<br>●装备怪兽不受魔法卡的效果影响。
+<br>●1回合1次，可以发动。这张卡破坏，从卡组把1张「罪」卡加入手卡。
+<br>②：场地区域有卡存在的场合，从自己墓地把这张卡和1张「罪」卡除外才能发动。场上的怪兽全部破坏。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-75983808.jpg" alt="Chaos Mystic Box" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Chaos Mystic Box</h3>
+          <div class="cn">混沌魔术箱</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：自己场上的其他卡为对象的效果由对方发动时才能发动。那些自己的卡之内1张回到手卡（里侧表示卡翻开确认），场上1张卡破坏。那之后，可以把和回到手卡的卡卡名不同的有「光与暗的仪式」的卡名记述的1只怪兽从手卡无视召唤条件特殊召唤。
+<br>②：这张卡被对方破坏的场合才能发动。从手卡·卡组把有「光与暗的仪式」的卡名记述的1只仪式怪兽特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-2372506.jpg" alt="Chaos Magical Hats" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Chaos Magical Hats</h3>
+          <div class="cn">混沌礼帽</div>
+          <div class="meta">魔法卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">①：对方把怪兽的效果·通常魔法·通常陷阱卡发动时才能发动。从卡组把3张卡名不同的魔法·陷阱卡作为卡名当作「混沌礼帽」使用的通常怪兽（魔法师族·暗·8星·攻/守0），和有「光与暗的仪式」的卡名记述的自己的主要怪兽区域1只怪兽混合洗切并里侧守备表示盖放。那之后，那个对方发动的效果变成「对方场上1只里侧守备表示怪兽破坏」。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-58036097.jpg" alt="Melffy Playtime Surprise" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Melffy Playtime Surprise</h3>
+          <div class="cn">扑通通梅尔菲时间</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：以自己的场上·墓地1只「童话动物」怪兽为对象才能发动。那只怪兽回到手卡。那之后，可以把自己的手卡·场上的怪兽作为融合素材，把1只兽族融合怪兽融合召唤。
+<br>②：自己场上有「童话动物」超量怪兽存在的场合，把墓地的这张卡除外才能发动。这个回合中，从额外卡组特殊召唤的自己场上的「童话动物」怪兽不受对方发动的效果影响。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-93898740.jpg" alt="Unchained Hunger" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Unchained Hunger</h3>
+          <div class="cn">破械习合</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：以包含自己场上的「破械神」连接怪兽的自己·对方场上2只表侧表示怪兽为对象才能发动。只用那2只怪兽为素材进行1只恶魔族连接怪兽的连接召唤。
+<br>②：盖放的这张卡被效果破坏的场合才能发动。从卡组把1只「破械」怪兽特殊召唤。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-26116996.jpg" alt="Revenge of the Paper Dolls" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Revenge of the Paper Dolls</h3>
+          <div class="cn">祟纸之报应</div>
+          <div class="meta">陷阱卡</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
+<br>①：以自己场上1只怪兽和对方场上1张表侧表示卡为对象才能发动。那只自己怪兽破坏，那张对方的卡的效果直到回合结束时无效。
+<br>②：盖放的这张卡被送去墓地的场合，以对方场上1张表侧表示卡为对象才能发动。那张卡的效果无效。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-77856460.jpg" alt="Helping Robo for Underwater Combat" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Helping Robo for Underwater Combat</h3>
+          <div class="cn">海中战型助手机器人</div>
+          <div class="meta">连接2 · 水属性 · 机械族 · 连接怪兽 · ATK 800</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">机械族怪兽2只
+<br>这个卡名的①②的效果1回合各能使用1次，这些效果发动的回合，自己不是机械族怪兽不能特殊召唤。
+<br>①：这张卡连接召唤的场合，以对方场上1只怪兽为对象才能发动。那只怪兽以及这张卡破坏。那之后，可以把除水属性怪兽外的1只攻击力1600以下的机械族怪兽从自己墓地特殊召唤。
+<br>②：这张卡被除外的场合才能发动。攻击力和守备力的数值相同的1只机械族怪兽从卡组加入手卡。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/MD-15778492.jpg" alt="Gaming Gamer GG" loading="lazy"></div>
+        <div class="body">
+          <div class="row"><span class="tag t-new">新卡</span><span class="set">Chaotic Horizon</span></div>
+          <h3>Gaming Gamer GG</h3>
+          <div class="cn">游戏自游机GG</div>
+          <div class="meta">阶级4 · 地属性 · 机械族 · ATK 2600 / DEF 2000</div>
+          
+          <details><summary>展开效果全文</summary><p class="eff">机械族4星怪兽×2
+<br>这个卡名的②的效果1回合只能使用1次。
+<br>①：这张卡特殊召唤的场合才能发动。对方场上的怪兽全部变成攻击表示。
+<br>②：对方的场上或墓地有怪兽存在的场合，把这张卡1个超量素材取除才能发动。从卡组·额外卡组把1只机械族怪兽送去墓地。那之后，以下效果可以适用。
+<br>●选自己墓地1只机械族超量怪兽，这张卡直到结束阶段当作和那只怪兽同名卡使用。</p></details>
+          <a class="src" href="https://yugipedia.com/wiki/Chaotic Horizon" target="_blank" rel="noopener">原文出处 ↗</a>
+        </div>
+      </article>
       <article class="card">
         <div class="thumb"><img src="images/MD-26364381.jpg" alt="Demiurge Ema" loading="lazy"></div>
         <div class="body">
@@ -304,42 +1628,9 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
         </div>
       </article></div></section>
   </div>
-  <div class="dayblock" id="d-2026-12-02">
-    <div class="dayhead"><h2>2026.12.02</h2><span class="wk">周三</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/CH03-20261202-0-apprentice-magician-of-the-lamp.webp" alt="Apprentice Magician of the Lamp" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
-          <h3>Apprentice Magician of the Lamp</h3>
-          <div class="cn">灯火之见习魔导士</div>
-          <div class="meta">等级4 · 炎属性 · 魔法师族 · 效果怪兽 · ATK 200 / DEF 200</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡在规则上当作「伟魔」卡使用。这个卡名的①②效果1回合各只能使用1次。
-<br>①：自己有被除外的魔法师族怪兽或融合怪兽的场合才能发动。这张卡从手卡特殊召唤。
-<br>②：自己场上其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上的1张表侧表示的魔法卡送去墓地。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/dec-2-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/CH03-20261202-1-epistle-magistus.webp" alt="Epistle Magistus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
-          <h3>Epistle Magistus</h3>
-          <div class="cn">贤者的书简<span class="arch">字段 伟魔</span></div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡1回合只能发动1张。这张卡发动的回合，自己不是魔法师族怪兽不能从手卡·卡组·墓地特殊召唤。
-<br>①：可以从以下效果选择1个发动。
-<br>●从卡组把「贤者之书简」以外的1张「伟魔」「恩底弥翁」「魔女工艺」魔法·陷阱卡加入手卡。
-<br>●场上表侧表示的魔法卡有4张以上的场合才能发动。从卡组把1只魔法师族怪兽特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/dec-2-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-24">
-    <div class="dayhead"><h2>2026.11.24</h2><span class="wk">周二</span><span class="sum">OCG 0 张 · MD 51 张（新 40，预告 11）</span></div>
-    <section class="sec"><h3>OCG 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section><section class="sec"><h3>MD 新卡<span>40 张</span></h3><div class="grid">
+  <div class="dayblock" id="d-md-2026-11-24">
+    <div class="dayhead"><h3>2026.11.24</h3><span class="wk">周二</span><span class="sum">新 40</span></div>
+    <section class="sec"><h3>新卡<span>40 张</span></h3><div class="grid">
       <article class="card">
         <div class="thumb"><img src="images/MD-67216732.jpg" alt="S-Force Nightcatcher" loading="lazy"></div>
         <div class="body">
@@ -906,227 +2197,11 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
           <details><summary>展开效果全文</summary><p class="eff">①：对方把怪兽特殊召唤的回合，对方场上的怪兽的效果发动时才能发动。那只把效果发动的怪兽破坏。那之后，那只怪兽存在过的区域的前面·后面·相邻的区域（怪兽区域·魔法与陷阱区域）有对方的卡存在的场合，那些全部破坏。</p></details>
           <a class="src" href="https://yugipedia.com/wiki/The_Realm_of_Trinity" target="_blank" rel="noopener">原文出处 ↗</a>
         </div>
-      </article></div></section><section class="sec"><h3>MD 预告 · 未上线<span>11 张</span></h3><p class="hint">官方/情报已公布，游戏内尚未实装；上线后会转为「新卡」。</p><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-00.jpg" alt="Black Chaos" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Black Chaos</h3>
-          <div class="cn">超魔剑士 黑暗混沌</div>
-          <div class="meta">等级8 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 3000 / DEF 2500</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。「超魔剑士 黑混沌」1回合1次在从自己的手卡·墓地让1只魔法师族·战士族的仪式怪兽回到卡组的场合才能特殊召唤。
-<br>①：把这张卡从手卡丢弃才能发动。从自己的卡组·墓地把有「光与暗的仪式」的卡名记述的1张永续陷阱卡在自己场上表侧表示放置。
-<br>②：只要自己墓地有仪式魔法卡存在，这张卡不受对方发动的效果影响。
-<br>③：1回合1次，自己主要阶段才能发动。对方场上2张卡除外。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-01.jpg" alt="Black Luster Soldier - Soldier of Light and Darkness" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Black Luster Soldier - Soldier of Light and Darkness</h3>
-          <div class="cn">光与暗的战士 混沌士兵</div>
-          <div class="meta">等级8 · 地属性 · 战士族 · 仪式效果怪兽 · ATK 3000 / DEF 2500</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「光与暗的仪式」降临
-<br>这个卡名的①③的效果1回合各能使用1次。
-<br>①：这张卡特殊召唤的场合，以对方场上1张卡为对象才能发动。那张卡除外。
-<br>②：这张卡只要在怪兽区域存在，不会被战斗破坏，不受除以这张卡为对象的效果以外的对方发动的效果影响。
-<br>③：这张卡战斗破坏对方怪兽时才能发动。这张卡的攻击力上升1500，只再1次可以继续攻击。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-02.jpg" alt="Celtic Mystic" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Celtic Mystic</h3>
-          <div class="cn">精灵圣贤者</div>
-          <div class="meta">等级4 · 光属性 · 战士族 · 效果怪兽 · ATK 1400 / DEF 2000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
-<br>①：这张卡召唤·特殊召唤的场合才能发动。自己手卡全部给对方观看。那之中有着有「光与暗的仪式」的卡名记述的卡的场合，自己可以抽3张。抽卡的场合，再选自己2张手卡丢弃。这个效果的发动后，直到回合结束时自己只能有1次从额外卡组把怪兽特殊召唤。
-<br>②：把这张卡解放才能发动。从手卡把有「光与暗的仪式」的卡名记述的1只仪式怪兽特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-03.jpg" alt="Chaos Magical Hats" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Chaos Magical Hats</h3>
-          <div class="cn">混沌礼帽</div>
-          <div class="meta">魔法卡</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：对方把怪兽的效果·通常魔法·通常陷阱卡发动时才能发动。从卡组把3张卡名不同的魔法·陷阱卡作为卡名当作「混沌礼帽」使用的通常怪兽（魔法师族·暗·8星·攻/守0），和有「光与暗的仪式」的卡名记述的自己的主要怪兽区域1只怪兽混合洗切并里侧守备表示盖放。那之后，那个对方发动的效果变成「对方场上1只里侧守备表示怪兽破坏」。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-04.jpg" alt="Chaos Mystic Box" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Chaos Mystic Box</h3>
-          <div class="cn">混沌魔术箱</div>
-          <div class="meta">魔法卡</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：自己场上的其他卡为对象的效果由对方发动时才能发动。那些自己的卡之内1张回到手卡（里侧表示卡翻开确认），场上1张卡破坏。那之后，可以把和回到手卡的卡卡名不同的有「光与暗的仪式」的卡名记述的1只怪兽从手卡无视召唤条件特殊召唤。
-<br>②：这张卡被对方破坏的场合才能发动。从手卡·卡组把有「光与暗的仪式」的卡名记述的1只仪式怪兽特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-05.jpg" alt="Griffoh" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Griffoh</h3>
-          <div class="cn">咕里佛</div>
-          <div class="meta">等级1 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 300 / DEF 200</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①的效果1回合只能使用1次。
-<br>①：自己·对方回合，可以把这张卡从手卡丢弃，从以下效果选择1个发动。
-<br>●这个回合，自己受到的战斗·效果伤害只有1次变成0。
-<br>●从卡组把有「光与暗的仪式」的卡名记述的1张速攻魔法·陷阱卡在自己场上盖放。这个效果盖放的卡在盖放的回合也能发动。
-<br>②：8星仪式怪兽1只仪式召唤的场合，可以由这1张卡作为仪式召唤需要的数值的解放使用。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-06.jpg" alt="Light and Darkness Ritual" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Light and Darkness Ritual</h3>
-          <div class="cn">光与暗的仪式</div>
-          <div class="meta">魔法卡</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②的效果1回合只能使用1次。
-<br>①：等级合计直到变成仪式召唤的怪兽的等级以上为止，把自己的手卡·场上的怪兽解放或者作为解放的代替而把自己墓地的怪兽除外，从手卡把「黑色混沌之魔术师 黑混沌」或「光与暗之战士 混沌战士」仪式召唤。
-<br>②：这张卡在墓地存在的场合才能发动。把有「光与暗的仪式」的卡名记述的1张卡和这张卡从自己墓地加入手卡。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-07.jpg" alt="Magician of Dark Chaos - Black Chaos" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Magician of Dark Chaos - Black Chaos</h3>
-          <div class="cn">黑色混元之魔术师 黑暗混沌</div>
-          <div class="meta">等级8 · 暗属性 · 魔法师族 · 仪式效果怪兽 · ATK 2800 / DEF 2600</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「光与暗的仪式」降临
-<br>这个卡名的①③的效果1回合各能使用1次。
-<br>①：这张卡特殊召唤的场合才能发动。从自己墓地把1张魔法卡加入手卡。
-<br>②：只要这张卡在怪兽区域存在，自己场上的魔法·陷阱卡不会被对方的效果破坏，不能用对方的效果除外，这张卡不受除以这张卡为对象的效果以外的对方发动的效果影响。
-<br>③：以对方场上1张卡为对象才能发动。那张卡里侧除外。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-08.jpg" alt="Mind Shuffle" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Mind Shuffle</h3>
-          <div class="cn">双心切换</div>
-          <div class="meta">陷阱卡</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①的效果1回合只能使用1次，①②的效果在同一连锁上不能发动。
-<br>①：自己·对方回合可以发动。从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。那之后，选自己1张手卡丢弃。
-<br>②：对方把卡的效果发动时，让自己场上1只7星以上的怪兽回到手卡才能发动。把和回去的怪兽卡名不同的有「光与暗的仪式」的卡名记述的1只怪兽从手卡无视召唤条件特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-09.jpg" alt="Skull Archfiend of Chaos" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Skull Archfiend of Chaos</h3>
-          <div class="cn">混沌之魔王－骷髅恶魔</div>
-          <div class="meta">等级6 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 2500 / DEF 1200</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。
-<br>①：这张卡在手卡·墓地存在的场合，以除这张卡外的包含有「光与暗的仪式」的卡名记述的卡的自己·对方的墓地·除外状态（表侧）的卡合计3张为对象才能发动。那些卡用喜欢的顺序回到卡组下面，这张卡特殊召唤。
-<br>②：这张卡被送去墓地的场合，从手卡·卡组把1张仪式魔法卡送去墓地才能发动。把1只在那张卡有卡名记述的仪式怪兽从卡组加入手卡。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MDUP-light-dark-ritual-10.jpg" alt="Spell Shattering Sword" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-soon">预告</span><span class="set">Chaotic Horizon</span></div>
-          <h3>Spell Shattering Sword</h3>
-          <div class="cn">魔法效果之剑</div>
-          <div class="meta">魔法卡</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的卡在1回合只能发动1张。
-<br>①：可以从以下效果选择1个发动。
-<br>●对方场上的表侧表示的魔法卡全部破坏。
-<br>●以对方场上1只表侧表示怪兽为对象才能发动。选自己的手卡·墓地1张「光与暗的仪式」，给双方确认。那之后，作为对象的怪兽的攻击力变成0，效果无效化。
-<br>②：这张卡被对方破坏的场合才能发动。对方的手卡·场上1张卡破坏（从手卡是随机选）。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/2026/december-1/upcoming-selection-pack-cards/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
       </article></div></section>
   </div>
-  <div class="dayblock" id="d-2026-11-22">
-    <div class="dayhead"><h2>2026.11.22</h2><span class="wk">周日</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261122-0-cubic-vajra.webp" alt="Cubic Vajra" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>Cubic Vajra</h3>
-          <div class="cn">方界・伐折罗（暂译）<span class="arch">字段 方界</span></div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡名的①②效果1回合各只能使用1次。<br>①：从卡组把1张具有放置方界指示物效果的卡加入手牌，那张卡是怪兽的场合，再给对手造成800点伤害。<br>②：把墓地的这张卡除外才能发动：从自己墓地选1只「方界胤 毗贾姆」特殊召唤，那之后可以从额外卡组把1只「方界」融合怪兽融合召唤（用手卡·场上的怪兽作为素材）。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-22-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-20261122-0-white-horned-buster-dragon.webp" alt="White-Horned Buster Dragon" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>White-Horned Buster Dragon</h3>
-          <div class="cn">白角爆裂龙（暂译）</div>
-          <div class="meta">等级10 · 暗属性 · 龙族 · 效果怪兽 · ATK 4000 / DEF 1400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤・不能通常盖放。只有自己除外区表侧表示怪兽的攻击力合计在4000以上，或自己里侧除外的卡在5张以上的场合，才能从手卡特殊召唤。用这个方式对「白角爆裂龙」的特殊召唤1回合只能有1次。<br>这张卡的效果1回合只能使用1次。<br>①：对手发动魔法卡，或对手场上的怪兽发动效果的场合（快速效果）可以发动：把自己墓地1张与该卡同种类（怪兽或魔法）的卡除外，那个发动无效，这张卡的攻击力上升600。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-22-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-20">
-    <div class="dayhead"><h2>2026.11.20</h2><span class="wk">周五</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261120-0-illusion-palladium-oracle-mahad.webp" alt="Illusion Palladium Oracle Mahad" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>Illusion Palladium Oracle Mahad</h3>
-          <div class="cn">幻影守护神官 马哈德（暂译）</div>
-          <div class="meta">等级7 · 光属性 · 魔法师族 · 效果怪兽 · ATK 2500 / DEF 2100</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡名的①效果1回合只能特殊召唤1次。<br>①：自己除外区有光·暗属性怪兽的场合可以发动：把这张卡从手卡特殊召唤。<br>②：场上存在暗属性怪兽的场合，这张卡的原本攻击力变成2倍。<br>③：这张卡战斗破坏怪兽，且自己场上或墓地有「黑魔术师」的场合：给对手造成那只被破坏怪兽原本攻击力数值的伤害。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-20-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261120-1-high-speed-aria.webp" alt="High Speed Aria" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>High Speed Aria</h3>
-          <div class="cn">高速咏叹调（暂译）</div>
-          <div class="meta">通常陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：从以下效果中选1个发动，那之后从手卡把1张卡送去墓地。<br>●以双方墓地1只怪兽为对象：把那只怪兽特殊召唤到自己场上。<br>●从额外卡组把1只融合怪兽融合召唤（用手卡·场上的怪兽作为素材）。<br>●把手卡1只仪式怪兽仪式召唤（用手卡·场上合计等级达到其等级的怪兽作为祭品）。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-20-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-19">
-    <div class="dayhead"><h2>2026.11.19</h2><span class="wk">周四</span><span class="sum">OCG 0 张 · MD 2 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section><section class="sec"><h3>MD 新卡<span>2 张</span></h3><div class="grid">
+  <div class="dayblock" id="d-md-2026-11-19">
+    <div class="dayhead"><h3>2026.11.19</h3><span class="wk">周四</span><span class="sum">新 2</span></div>
+    <section class="sec"><h3>新卡<span>2 张</span></h3><div class="grid">
       <article class="card">
         <div class="thumb"><img src="images/upcoming-selection-pack-cards-20261119-0-the-chaotic-phantasmal-sacred-beasts.jpg" alt="The Chaotic Phantasmal Sacred Beasts" loading="lazy"></div>
         <div class="body">
@@ -1152,421 +2227,9 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
         </div>
       </article></div></section>
   </div>
-  <div class="dayblock" id="d-2026-11-15">
-    <div class="dayhead"><h2>2026.11.15</h2><span class="wk">周日</span><span class="sum">OCG 5 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>5 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261115-0-ghostrick-spunkie.webp" alt="Ghostrick Spunkie" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Spunkie</h3>
-          <div class="cn">鬼计鬼火<span class="arch">字段 鬼计</span></div>
-          <div class="meta">等级1 · 暗属性 · 恶魔族 · 效果怪兽 · ATK 300 / DEF 200</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。自己场上有「鬼计」怪兽的场合才能通常召唤。<br>①：对手在场上发动怪兽效果时（速攻效果）可以发动。将这张卡从手牌以里侧守备表示特殊召唤。那之后，从自己手牌・卡组选1张「鬼计」场地魔法卡或永续陷阱卡以表侧表示放置到自己场上。对手墓地的卡在5张以上的场合，可以再从自己手牌将1只怪兽以里侧守备表示特殊召唤。<br>②：1回合1次可以发动。将这张卡变成里侧守备表示。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261115-1-ghostrick-freeze.webp" alt="Ghostrick Freeze" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Freeze</h3>
-          <div class="cn">鬼计冻结<span class="arch">字段 鬼计</span></div>
-          <div class="meta">永续陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：自己场上没有表侧表示的「鬼计」以外的卡的场合，对手场上盖放的魔法・陷阱卡直到下个回合结束时不能发动。<br>②：1回合1次可以发动。将自己墓地・除外状态的「鬼计」卡最多5张洗回卡组。<br>③：这张卡在持有者场上被对手送去墓地的场合可以发动。将对手场上的怪兽全部变成里侧守备表示。那些怪兽不能变更表示形式。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/VP26-20261115-1-summon-thunder-blast.webp" alt="Counterattack Hand" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
-          <h3>Counterattack Hand</h3>
-          <div class="cn">反击的手牌（暂译）</div>
-          <div class="meta">速攻魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/VP26-20261115-2-the-three-musketeers-of-summoning-god.webp" alt="Summon Thunder Blast" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
-          <h3>Summon Thunder Blast</h3>
-          <div class="cn">召雷弹（暂译）</div>
-          <div class="meta">永续陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><div class="noimg">无图</div></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">VP26</span></div>
-          <h3>The Three Musketeers of Summoning God</h3>
-          <div class="cn">呼唤神的三铳士（暂译）</div>
-          <div class="meta">等级5 · 光属性</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">效果文本尚未公开。目前只有杂志图透，卡面效果栏被 SECRET 贴纸遮盖；官方公布后补。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-15-2026/VP26/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-13">
-    <div class="dayhead"><h2>2026.11.13</h2><span class="wk">周五</span><span class="sum">OCG 1 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>1 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/yos3-20261113-0-spellbook-genius-of-prophecy.webp" alt="Spellbook Genius of Prophecy" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">yos3</span></div>
-          <h3>Spellbook Genius of Prophecy</h3>
-          <div class="cn">魔导书贤才 巴特尔（暂译）</div>
-          <div class="meta">等级2 · 水属性 · 魔法师族 · 效果怪兽 · ATK 500 / DEF 400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②③的效果1回合各能使用1次。<br>①：这张卡以抽卡以外的方式加入手牌的场合可以发动。将这张卡特殊召唤。<br>②：自己的场上或墓地有「恩底弥翁之圣月皇太子 雷格鲁斯」的场合，将自己墓地的1张魔法卡除外可以发动。从手牌将1只怪兽特殊召唤。<br>③：战斗阶段（速攻效果）：将自己墓地的1张魔法卡除外，以场上1只表侧表示怪兽为对象可以发动。将那只怪兽变成里侧守备表示。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-13-2026/yos3/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-12">
-    <div class="dayhead"><h2>2026.11.12</h2><span class="wk">周四</span><span class="sum">OCG 1 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>1 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/yo13-20261112-0-conviction-of-the-unchained.webp" alt="Conviction of the Unchained" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">yo13</span></div>
-          <h3>Conviction of the Unchained</h3>
-          <div class="cn">破械断狱（暂译）</div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：以场上的最多2张魔法・陷阱卡（包含自己场上的卡）为对象可以发动。将那些卡破坏。破坏的卡是里侧表示的卡的场合，可以再从自己卡组将1只「破械」怪兽送去墓地。<br>②：场上的这张卡被「破械」卡的效果破坏的场合可以发动。从自己卡组将1只等级8的「破械」怪兽特殊召唤。那之后，可以将自己手牌的1张卡和对手墓地的1张卡洗回卡组。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-12-2026/yo13/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-11">
-    <div class="dayhead"><h2>2026.11.11</h2><span class="wk">周三</span><span class="sum">OCG 12 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>12 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-001.webp" alt="Blue-Eyes Alternative White Dragon, the Guided Phantom Beast" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Blue-Eyes Alternative White Dragon, the Guided Phantom Beast</h3>
-          <div class="cn">蓝眼亚白龙・引导幻兽（暂译）</div>
-          <div class="meta">等级8 · 光属性 · 龙族 · 效果怪兽 · ATK 3000 / DEF 2500</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：这张卡在手牌的场合可以发动。从自己手牌・卡组将1只「青眼白龙」除外，将这张卡特殊召唤。那之后，可以从自己手牌・卡组・墓地将1张「无尽黑暗」以表侧表示放置在自己的场上区域。<br>②：自己除外状态有「青眼」怪兽的场合，以对手场上的1张卡为对象可以发动。将那张卡除外。这张卡这个回合不能攻击。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-002.webp" alt="Krystal Cloud Dragon" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Krystal Cloud Dragon</h3>
-          <div class="cn">水晶云龙（暂译）</div>
-          <div class="meta">等级6 · 光属性 · 龙族 · 效果怪兽 · ATK 2500 / DEF 1000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②效果1回合各能使用1次。<br>①：自己场上没有怪兽的场合，或者自己场上的怪兽全部是记述了「无尽黑暗」的怪兽的场合才能发动。把这张卡从手牌特殊召唤。<br>②：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1只记述了「无尽黑暗」的怪兽（等级6的怪兽除外）加入手牌。自己存在被除外的「蓝眼」怪兽的场合，可以改为把2只属性不同的那类怪兽加入手牌。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-003.webp" alt="Assault Slash Wyvern" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Assault Slash Wyvern</h3>
-          <div class="cn">突袭斩翼龙（暂译）</div>
-          <div class="meta">等级4 · 光属性 · 龙族 · 效果怪兽 · ATK 1800 / DEF 1000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②效果1回合各能使用1次。<br>①：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1只「蓝眼」怪兽送去墓地或除外。<br>②：自己存在被除外的「蓝眼」怪兽的场合，可以把这张卡解放发动。从自己的卡组·墓地选1只记述了「无尽黑暗」的怪兽（「突袭斩翼龙」除外）或者1只「蓝眼白龙」特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-004.webp" alt="Saggi the Dark Sacrifice Clown" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Saggi the Dark Sacrifice Clown</h3>
-          <div class="cn">暗黑牺牲小丑・萨基（暂译）</div>
-          <div class="meta">等级3 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 600 / DEF 1500</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②③效果1回合各能使用1次。<br>①：这张卡召唤·特殊召唤成功的场合才能发动。从卡组把1张记述了「无尽黑暗」的魔法·陷阱卡或者1张「暗黑牺牲」加入手牌。<br>②：自己存在被除外的「蓝眼」怪兽的对手回合，可以把这张卡解放，以场上1只怪兽为对象发动。那只怪兽破坏。<br>③：自己场上的龙族怪兽要被卡的效果破坏的场合，可以作为代替把这张卡从手牌·场上除外。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-027.webp" alt="Blue-Eyes Chaos MAXIMUM Dragon" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Blue-Eyes Chaos MAXIMUM Dragon</h3>
-          <div class="cn">蓝眼混沌极限龙（暂译）</div>
-          <div class="meta">等级8 · 暗属性 · 龙族 · 仪式效果怪兽 · ATK 4000 / DEF 0</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">以「混沌形态」降临。这张卡只能通过仪式召唤特殊召唤。这个卡名的①效果1回合只能使用1次。<br>①：可以把这张卡从手牌除外发动。从卡组·墓地·被除外的卡中把1张「新混沌形态」加入手牌。<br>②：自己记述了「无尽黑暗」的怪兽攻击守备表示怪兽的场合，给对手造成贯通战斗伤害。<br>③：这张卡进行战斗给对手造成的战斗伤害变成2倍。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/PASO/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-029.webp" alt="Neo Blue-Eyes Hyper Ultimate Dragon" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Neo Blue-Eyes Hyper Ultimate Dragon</h3>
-          <div class="cn">真青眼超究极龙（暂译）</div>
-          <div class="meta">等级10 · 光属性 · 龙族 · 融合效果怪兽 · ATK 4500 / DEF 3800</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「青眼白龙」＋卡名记述「无尽黑暗」的怪兽（或「青眼白龙」）×2<br>①：这张卡在同1次战斗阶段中可以攻击怪兽3次。<br>②：自己主要阶段可以发动。从自己的卡组・墓地选1张卡名记述「无尽黑暗」的魔法・陷阱卡在自己场上盖放。<br>③：对手发动场上的怪兽的效果时可以发动。将那只怪兽除外。</p></details>
-          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-049.webp" alt="Endless Darkness" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Endless Darkness</h3>
-          <div class="cn">无尽黑暗（暂译）</div>
-          <div class="meta">场地魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②③的效果1回合各能使用1次。<br>①：原本攻击力4000以上的自己场上的怪兽不会被效果破坏，对手不能将它们作为效果的对象。<br>②：自己主要阶段可以发动。从卡组将「无尽黑暗」以外的1张卡名记述「无尽黑暗」的卡加入手牌。那之后，选1张自己的手牌丢弃。<br>③：这张卡被对手破坏的场合可以发动。从卡组将1只攻击力4000的10星怪兽加入手牌。</p></details>
-          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-050.webp" alt="Neo Chaos Form" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Neo Chaos Form</h3>
-          <div class="cn">新・混沌形态（暂译）</div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的以下效果1回合只能有1次使用其中任意1个。<br>●将自己手牌・墓地・除外状态的怪兽作为融合素材返回卡组，将1只「青眼」融合怪兽融合召唤。<br>●为使等级合计达到仪式召唤的怪兽的等级以上，将自己手牌・场上・墓地的卡名记述「无尽黑暗」的怪兽或「青眼白龙」除外，将自己手牌・除外状态的1只「混沌」仪式怪兽仪式召唤。</p></details>
-          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-051.webp" alt="Dimension Transcend" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Dimension Transcend</h3>
-          <div class="cn">次元超越（暂译）</div>
-          <div class="meta">速攻魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：将卡名记述「无尽黑暗」的自己墓地・除外状态的1只怪兽特殊召唤。在对手发动过效果的回合发动这张卡的场合，也可以从卡组选要特殊召唤的怪兽。<br>②：自己・对手的战斗阶段开始时，将墓地的这张卡除外可以发动。将自己的除外状态的1只「青眼白龙」特殊召唤。用这个效果特殊召唤的怪兽在战斗阶段结束时除外。</p></details>
-          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/PASO-071.webp" alt="Pandemic Infection" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">PASO</span></div>
-          <h3>Pandemic Infection</h3>
-          <div class="cn">大流行感染（暂译）</div>
-          <div class="meta">通常陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①②的效果1回合各能使用1次。<br>①：以卡名记述「无尽黑暗」的自己场上・墓地的1只怪兽为对象可以发动。自己失去那只怪兽的攻击力数值的LP。这个回合，对手场上的怪兽的攻击力下降那个数值。<br>②：将墓地的这张卡除外，以对手场上的1只攻击力0的怪兽为对象可以发动。将那只怪兽除外。</p></details>
-          <a class="src" href="https://yu-gi-oh.jp/news/gdjfxjmastia/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261111-0-marincess-blue-crystal-heart.webp" alt="Marincess Blue Crystal Heart" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Marincess Blue Crystal Heart</h3>
-          <div class="cn">海晶少女 蓝水晶心</div>
-          <div class="meta">连接2 · 水属性 · 电子界族 · 连接效果怪兽 · ATK 0</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「海晶少女」怪兽×2<br>这张卡在规则上当作「海晶少女 水晶心」使用。这个卡名的①②效果1回合各能使用1次。<br>①：以自己墓地1只「海晶少女」连接怪兽为对象才能发动。那只怪兽特殊召唤到这张卡所指向的自己的区域。<br>②：这张卡作为连接3以上的「海晶少女」怪兽的连接素材被送去墓地的场合才能发动。从卡组把1张「海晶少女」卡送去墓地。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261111-1-marincess-overflow.webp" alt="Marincess Overflow" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Marincess Overflow</h3>
-          <div class="cn">海晶少女神流</div>
-          <div class="meta">通常陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">自己场上有连接3以上的「海晶少女」怪兽的场合，这张卡可以从手牌发动。<br>①：以场上最多为自己场上的「海晶少女」连接怪兽数量的魔法·陷阱卡为对象才能发动。那些卡破坏。<br>②：可以把这张卡从墓地除外发动。把自己场上1只连接3以上的「海晶少女」连接怪兽送去墓地，那之后可以从手牌·墓地选1只水族仪式怪兽特殊召唤（这个特殊召唤当作仪式召唤）。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-11-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-10">
-    <div class="dayhead"><h2>2026.11.10</h2><span class="wk">周二</span><span class="sum">OCG 4 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>4 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261110-obelisk-pharaoh-memory.jpg" alt="Obelisk the Tormentor, the Pharaoh&#x27;s Memory" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>Obelisk the Tormentor, the Pharaoh&#x27;s Memory</h3>
-          <div class="cn">欧贝利斯克的巨神兵・法老之记忆（暂译）</div>
-          <div class="meta">等级10 · 神属性 · 幻神兽族 · 效果怪兽 · ATK 4000 / DEF 4000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡不能通常召唤。只能通过自身效果特殊召唤。这个卡名的效果1场决斗中只能使用1次。<br>①：自己抽到这张卡时，或者对手怪兽宣言直接攻击时，可以把这张卡从手牌公开发动。从自己墓地尽可能特殊召唤这个回合被破坏的怪兽，然后尽可能解放怪兽，并特殊召唤这张卡。这个效果解放了3只以上怪兽的场合，再尽可能破坏对手场上的怪兽，那之后对手的基本分减半。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261110-1-enhanced-counter.webp" alt="Enhanced Counter" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>Enhanced Counter</h3>
-          <div class="cn">强化反击（暂译）</div>
-          <div class="meta">通常陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：从以下效果中选择1个发动。<br>●要让自己的卡或效果给自己造成伤害的场合才能发动。那个伤害变成0。那个效果处理完毕后，自己场上1只表侧表示怪兽的攻击力上升相当于那个伤害的数值。<br>●自己的怪兽和对手怪兽进行战斗的伤害计算时才能发动。那只进行战斗的自己怪兽的攻击力只在伤害计算时上升相当于那只对手怪兽攻击力的数值。<br>●自己受到战斗伤害或效果伤害时才能发动。给对手造成相当于自己受到的伤害的数值的伤害。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/MVB1-20261110-2-dragon-s-orb.webp" alt="Dragon&#x27;s Orb" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">MVB1</span></div>
-          <h3>Dragon&#x27;s Orb</h3>
-          <div class="cn">龙之宝玉（暂译）</div>
-          <div class="meta">通常陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的②效果1回合只能使用1次。<br>①：这个回合，自己场上的龙族怪兽发动的效果及其发动不会被无效化。<br>②：自己场上有通常怪兽或者效果被无效化的龙族怪兽的场合，可以把这张卡从墓地除外发动。从卡组把2只攻击力·守备力相同、卡名不同的龙族怪兽加入手牌。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/MVB1/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/TFGX-20261110-0-arcana-force-viii-the-strength.webp" alt="Arcana Force VIII - The Strength" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">TFGX</span></div>
-          <h3>Arcana Force VIII - The Strength</h3>
-          <div class="cn">秘仪之力VIII－力量（暂译）</div>
-          <div class="meta">等级5 · 光属性 · 天使族 · 效果怪兽 · ATK 1800 / DEF 1800</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这个卡名的①效果1回合只能使用1次。<br>①：场上有持有投掷硬币效果的卡存在的场合才能发动。把这张卡从手牌特殊召唤。<br>②：这张卡召唤·特殊召唤成功时发动。投掷1次硬币。<br>●正面：得到对手场上1只怪兽的控制权。<br>●反面：把自己场上1只其他怪兽的控制权转移给对手。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-10-2026/TFGX/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-09">
-    <div class="dayhead"><h2>2026.11.09</h2><span class="wk">周一</span><span class="sum">OCG 8 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>8 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/27PR-20261109-0-minjal-khery-hebet.webp" alt="Minjal Khery Hebet" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
-          <h3>Minjal Khery Hebet</h3>
-          <div class="cn">米恩贾尔・凯瑞・赫贝特（暂译）</div>
-          <div class="meta">等级6 · 暗属性 · 不死族 · 通常怪兽 · ATK 1900 / DEF 0</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">记录这个世界的一切，并对前往冥府的灵魂作出裁决。其宣判之声听来像「咕哇哇」。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/27PR-20261109-1-black-shasta.webp" alt="Black Shasta" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
-          <h3>Black Shasta</h3>
-          <div class="cn">黑色沙斯塔（暂译）</div>
-          <div class="meta">等级6 · 水属性 · 恐龙族 · 效果怪兽 · ATK 1200 / DEF 1200</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：这张卡在手牌，自己场上有通常怪兽或恐龙族怪兽的场合才能发动，把这张卡特殊召唤。<br>②：这张卡被战斗或卡的效果破坏送去墓地的场合，可以作为装备魔法卡给场上1只表侧表示怪兽装备，得到以下效果。<br>● 装备怪兽的攻击力下降2400。<br>● 装备怪兽原本攻击力在2500以上的场合，装备怪兽不能发动效果。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/27PR-20261109-2-craydeath-the-four-dimensional-dragon.webp" alt="Craydeath the Four-Dimensional Dragon" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
-          <h3>Craydeath the Four-Dimensional Dragon</h3>
-          <div class="cn">四维龙 克雷戴斯（暂译）</div>
-          <div class="meta">等级8 · 暗属性 · 龙族 · 同调效果怪兽 · ATK 2400 / DEF 2400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">协调＋协调以外的怪兽1只以上<br>①：把自己手牌最多4张卡除外，之后按除外的数量适用以下效果（这张卡的效果1回合各能使用1次）。<br>● 1张：从手牌把1只等级4以下的怪兽特殊召唤。<br>● 2张：把场上1只等级4以下的怪兽除外。<br>● 3张：从卡组把1只暗属性怪兽送去墓地。<br>● 4张：下次自己的抽卡阶段，正常抽卡抽5张而不是1张。<br>②：每回合第4次攻击宣言时才能发动，这张卡的攻击力变成4000。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/27PR-20261109-3-triad-proteus.webp" alt="Triad Proteus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
-          <h3>Triad Proteus</h3>
-          <div class="cn">三相普罗透斯（暂译）</div>
-          <div class="meta">连接2 · 地属性 · 岩石族 · 连接效果怪兽 · ATK 1500</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">连接素材：效果怪兽2只<br>这张卡的①效果1回合只能使用1次。<br>①：这张卡特殊召唤成功的场合，丢弃1张手牌才能发动，根据丢弃的卡的种类（怪兽·魔法·陷阱）得到以下效果。<br>● 怪兽：这张卡的攻击力上升800。<br>● 魔法：自己场上的怪兽被卡的效果破坏的场合，可以作为代替把这张卡破坏。<br>● 陷阱：1回合1次，怪兽特殊召唤到这张卡连接指向的区域的场合才能发动，把这张卡连接指向的怪兽全部破坏。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/27PR-20261109-4-finger-game.webp" alt="Finger Game" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">27PR</span></div>
-          <h3>Finger Game</h3>
-          <div class="cn">手指游戏（暂译）</div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「Finger Game」1回合只能发动1张。<br>①：双方各自把卡组2张卡按任意顺序放到卡组最上面，之后各自宣言0到4的数字，各自翻开卡组最上面2张。宣言的数字与翻开的4张中怪兽数量相同的玩家，把翻开的卡中1张加入手牌，另1张放到卡组最下面；数字不同的玩家把翻开的卡按任意顺序放到卡组最下面。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/27PR/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/CH03-20261109-0-dunamis-magistus.webp" alt="Dunamis Magistus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
-          <h3>Dunamis Magistus</h3>
-          <div class="cn">神灵的来临<span class="arch">字段 伟魔</span></div>
-          <div class="meta">速攻魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：以自己场上1张融合·同调·超量·连接怪兽卡为对象才能发动，那张卡返回额外卡组，那之后可以从额外卡组把与那张卡相同种类（融合·同调·超量·连接）的1只「Magistus」怪兽特殊召唤。<br>②：自己的主要阶段，把自己墓地的这张卡除外，以自己场上1只超量怪兽为对象才能发动，从卡组选1只「Magistus」怪兽作为XYZ素材给那只怪兽。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/CH03-20261109-1-endymion-the-lord-of-magistus.webp" alt="Endymion, the Lord of Magistus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
-          <h3>Endymion, the Lord of Magistus</h3>
-          <div class="cn">圣魔之贤王 恩底弥翁<span class="arch">字段 伟魔</span></div>
-          <div class="meta">等级7 · 暗属性 · 魔法师族 · 效果怪兽 · ATK 2700 / DEF 1700</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">【灵摆效果】这张卡的②灵摆效果1回合只能使用1次。<br>①：每次魔法卡发动，那个效果处理时给这张卡放置1个魔法指示物。<br>②：自己的主要阶段才能发动，把这张卡破坏，从卡组把1只等级7以外的「Magistus」或「Endymion」怪兽加入手牌。<br>【怪兽效果】这张卡不能通常召唤。把自己场上1张表侧表示的魔法卡除外，才能从手牌·额外卡组特殊召唤。这个方式特殊召唤「Endymion, the Lord of Magistus」1回合只能1次。<br>①：这张卡装备有装备卡的场合，不会被战斗和卡的效果破坏。<br>②：这张卡攻击的伤害步骤结束时，把自己场上1张表侧表示的魔法卡除外，或把自己场上3个魔法指示物取除才能发动，这张卡的攻击力上升500，且可以再攻击1次。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/CH03-20261109-2-wisprath-magistus.webp" alt="Wisprath Magistus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">CH03</span></div>
-          <h3>Wisprath Magistus</h3>
-          <div class="cn">绝火的祆威<span class="arch">字段 伟魔</span></div>
-          <div class="meta">速攻魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合只能使用其中1个，且1回合只能使用1次。<br>①：以自己场上1只「Magistus」怪兽或魔法师族怪兽和对手场上1只表侧表示怪兽为对象才能发动，把后者的怪兽当作攻击力上升500的装备魔法卡给前者的怪兽装备。<br>②：自己的主要阶段，这张卡在墓地存在的场合，以自己墓地1只融合·同调·超量·连接怪兽为对象才能发动，那只怪兽和这张卡洗回卡组。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-9-2026/CH03/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-07">
-    <div class="dayhead"><h2>2026.11.07</h2><span class="wk">周六</span><span class="sum">OCG 1 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>1 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/VJMP-20261107-0-b-l-a-c-k-parfait.jpg" alt="B.L.A.C.K. Parfait" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">VJMP</span></div>
-          <h3>B.L.A.C.K. Parfait</h3>
-          <div class="cn">莓柠苹巧奇之黑芭菲</div>
-          <div class="meta">永续魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①效果1回合只能使用1次。<br>①：自己的主要阶段才能发动，从卡组把1只「Magician Girl」怪兽加入手牌。<br>②：对手通常召唤·特殊召唤怪兽的场合才能发动，从手牌把1只属性与自己场上怪兽都不同的「Magician Girl」怪兽特殊召唤；那之后自己场上有「Dark Magician Girl」的场合，可以把场上这张卡以外的1张表侧表示的卡的效果无效，直到结束阶段。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-7-2026/VJMP/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-11-05">
-    <div class="dayhead"><h2>2026.11.05</h2><span class="wk">周四</span><span class="sum">OCG 0 张 · MD 43 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section><section class="sec"><h3>MD 新卡<span>43 张</span></h3><div class="grid">
+  <div class="dayblock" id="d-md-2026-11-05">
+    <div class="dayhead"><h3>2026.11.05</h3><span class="wk">周四</span><span class="sum">新 43</span></div>
+    <section class="sec"><h3>新卡<span>43 张</span></h3><div class="grid">
       <article class="card">
         <div class="thumb"><img src="images/MD-88570003.jpg" alt="Dark Magician, the Pharaoh&#x27;s Servant" loading="lazy"></div>
         <div class="body">
@@ -2185,101 +2848,9 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
         </div>
       </article></div></section>
   </div>
-  <div class="dayblock" id="d-2026-11-04">
-    <div class="dayhead"><h2>2026.11.04</h2><span class="wk">周三</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261104-0-cubic-dimension.jpg" alt="Cubic Dimension" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Cubic Dimension</h3>
-          <div class="cn">方界领域<span class="arch">字段 方界</span></div>
-          <div class="meta">场地魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「Cubic Dimension」1回合只能发动1张。<br>①：这张卡发动时，从卡组把1只等级4以下的「Cubic」怪兽加入手牌。<br>②：双方不会受到怪兽之间战斗造成的伤害。<br>③：1回合1次，从手牌把1只「Cubic」怪兽无视召唤条件特殊召唤。<br>④：怪兽被战斗破坏的场合，被破坏怪兽的控制者受到那只怪兽原本攻击力数值的伤害。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-4-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261104-1-cubic-defense.jpg" alt="Cubic Defense" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Cubic Defense</h3>
-          <div class="cn">方界防阵<span class="arch">字段 方界</span></div>
-          <div class="meta">反击陷阱</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">①：对手怪兽攻击宣言时才能发动，那个攻击无效，那之后可以从手牌·卡组把最多2只「Cubic」怪兽无视召唤条件特殊召唤。<br>②：把自己墓地的这张卡除外，以自己场上1张「Cubic」卡为对象才能发动；这个回合，对手以那张卡为对象发动的卡或效果无效。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/nov-4-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-31">
-    <div class="dayhead"><h2>2026.10.31</h2><span class="wk">周六</span><span class="sum">OCG 5 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>5 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261031-0-ghostrick-lich.webp" alt="Ghostrick Lich" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Lich</h3>
-          <div class="cn">鬼计巫妖<span class="arch">字段 鬼计</span></div>
-          <div class="meta">等级3 · 暗属性 · 不死族 · 效果怪兽 · ATK 1500 / DEF 600</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">自己场上没有「Ghostrick」怪兽的场合，这张卡不能通常召唤。这张卡的①效果1回合只能使用1次。<br>①：这张卡通常召唤成功或翻转的场合才能发动，从卡组选1张「Ghostrick」速攻魔法卡或通常陷阱卡盖放（这张卡可以在本回合发动）；这个回合，自己只能特殊召唤暗属性怪兽。<br>②：1回合1次，把这张卡变成里侧守备表示。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261031-1-ghostrick-yoko.webp" alt="Ghostrick Yoko" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Yoko</h3>
-          <div class="cn">鬼计妖狐<span class="arch">字段 鬼计</span></div>
-          <div class="meta">阶级2 · 暗属性 · 魔法师族 · 超量效果怪兽 · ATK 900 / DEF 900</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">等级2的「Ghostrick」怪兽2只<br>自己从额外卡组1回合只能特殊召唤1次「Ghostrick Yoko」。<br>也可以把自己场上1只带有等级的里侧守备表示「Ghostrick」怪兽当作XYZ召唤。<br>①：这张卡不会被对手的卡的效果破坏。<br>②：1回合1次，把这张卡1个XYZ素材取除才能发动，从卡组把1只「Ghostrick」怪兽特殊召唤；这个回合，自己只能特殊召唤暗属性怪兽。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261031-2-ghostrick-master-alucard.webp" alt="Ghostrick Master Alucard" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Master Alucard</h3>
-          <div class="cn">鬼计妖魔之主 阿鲁卡德<span class="arch">字段 鬼计</span></div>
-          <div class="meta">阶级6 · 暗属性 · 不死族 · 超量效果怪兽 · ATK 2800 / DEF 2600</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">等级6的怪兽3只<br>也可以丢弃1张「Ghostrick」卡，把自己场上的「Ghostrick Alucard」当作XYZ召唤（把它的XYZ素材转给这张卡）。这张卡不能作为XYZ召唤的素材。<br>①：这张卡不能变成里侧守备表示。<br>②：1回合1次（快速效果），把这张卡1个XYZ素材取除才能发动，把对手场上的里侧表示的卡全部破坏。<br>③：魔法·陷阱卡发动时（快速效果），把这张卡2个XYZ素材取除才能发动，那个发动无效，那张卡盖放。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261031-3-ghostrick-garden.webp" alt="Ghostrick Garden" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Garden</h3>
-          <div class="cn">鬼计花园<span class="arch">字段 鬼计</span></div>
-          <div class="meta">场地魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">「Ghostrick Garden」1回合只能发动1张。<br>①：这张卡在场上表侧表示存在期间1次，从卡组把1只「Ghostrick」怪兽加入手牌。<br>②：怪兽被对手的卡的效果送去墓地的场合，从以下效果中选1个发动。<br>● 把自己场上1只表侧表示或里侧表示的「Ghostrick」怪兽变成表侧或里侧守备表示。<br>● 把自己卡组最上面1张卡作为XYZ素材给自场上1只「Ghostrick」XYZ怪兽。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/RV02-20261031-4-ghostrick-art.webp" alt="Ghostrick Art" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">RV02</span></div>
-          <h3>Ghostrick Art</h3>
-          <div class="cn">鬼计艺术<span class="arch">字段 鬼计</span></div>
-          <div class="meta">速攻魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：把自己手牌·场上最多2只「Ghostrick」怪兽解放，那之后从卡组把那个数量、卡名互不相同的「Ghostrick」怪兽以表侧表示或里侧守备表示特殊召唤；这个回合，自己只能特殊召唤暗属性怪兽。<br>②：自己的主要阶段，把自己墓地的这张卡除外才能发动，把自己场上1只里侧守备表示的「Ghostrick」怪兽变成表侧守备表示。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-31-2026/RV02/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-30">
-    <div class="dayhead"><h2>2026.10.30</h2><span class="wk">周五</span><span class="sum">OCG 0 张 · MD 1 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section><section class="sec"><h3>MD 新卡<span>1 张</span></h3><div class="grid">
+  <div class="dayblock" id="d-md-2026-10-30">
+    <div class="dayhead"><h3>2026.10.30</h3><span class="wk">周五</span><span class="sum">新 1</span></div>
+    <section class="sec"><h3>新卡<span>1 张</span></h3><div class="grid">
       <article class="card">
         <div class="thumb"><img src="images/upcoming-selection-pack-cards-20261030-3-teardrop-the-rikka-empress.jpg" alt="Teardrop the Rikka Empress" loading="lazy"></div>
         <div class="body">
@@ -2293,134 +2864,7 @@ border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:14
         </div>
       </article></div></section>
   </div>
-  <div class="dayblock" id="d-2026-10-23">
-    <div class="dayhead"><h2>2026.10.23</h2><span class="wk">周五</span><span class="sum">OCG 1 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>1 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261023-0-nightmare-twinkle.webp" alt="Nightmare Twinkle" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Nightmare Twinkle</h3>
-          <div class="cn">幻惑的绮罗星</div>
-          <div class="meta">等级4 · 光属性 · 幻想魔族 · 效果怪兽 · ATK 1700 / DEF 1700</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①效果1回合只能使用1次。<br>①：这张卡通常召唤·特殊召唤成功的场合才能发动，从卡组把1只等级7以下的幻想魔族怪兽特殊召唤（「Nightmare Twinkle」除外），那只怪兽在结束阶段返回手牌。<br>②：这张卡和怪兽进行战斗的场合，双方怪兽不会被那次战斗破坏。<br>③：1回合1次，这张卡进行过战斗的伤害步骤结束时才能发动，把场上全部怪兽的表示形式变更。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-23-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-22">
-    <div class="dayhead"><h2>2026.10.22</h2><span class="wk">周四</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261022-0-invincible-rocket-warrior.webp" alt="Invincible Rocket Warrior" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Invincible Rocket Warrior</h3>
-          <div class="cn">无敌的火箭战士</div>
-          <div class="meta">等级4 · 光属性 · 战士族 · 效果怪兽 · ATK 1500 / DEF 1300</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①③效果1回合各能使用1次。<br>①：从卡组把1张「Dark Time Wizard」相关的魔法·陷阱卡送去墓地才能发动，从手牌把这张卡特殊召唤，那之后，可以让对手场上1只怪兽的攻击力下降1500。这个回合，自己从额外卡组只能特殊召唤融合怪兽。<br>②：这张卡不会被卡的效果破坏。<br>③：这张卡攻击宣言时才能发动，从卡组把1只等级4的战士族怪兽加入手牌。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-22-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261022-1-the-legendary-insect-queen.webp" alt="The Legendary Insect Queen" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>The Legendary Insect Queen</h3>
-          <div class="cn">幻之昆虫女王</div>
-          <div class="meta">等级8 · 地属性 · 昆虫族 · 融合效果怪兽 · ATK 2600 / DEF 2400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">融合素材：「Dark Time Wizard」相关的怪兽2只，或等级1的地属性衍生物<br>这张卡只能以融合召唤，或把上述怪兽解放从额外卡组特殊召唤。无论哪种方式，自己1回合只能特殊召唤1次「The Legendary Insect Queen」。<br>①：这张卡特殊召唤成功的场合才能发动，把自己墓地的或被除外的「Dark Time Wizard」相关的卡最多2张加入手牌。<br>②：对手不能以自己场上「Dark Time Wizard」相关的其他卡为对象把卡的效果发动。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-22-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-21">
-    <div class="dayhead"><h2>2026.10.21</h2><span class="wk">周三</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261021-0-number-96-dark-manipulator.webp" alt="Number 96: Dark Manipulator" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Number 96: Dark Manipulator</h3>
-          <div class="cn">No.96 黑偶<span class="arch">字段 No.</span></div>
-          <div class="meta">阶级2 · 暗属性 · 恶魔族 · 超量效果怪兽 · ATK 100 / DEF 1000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">等级2的暗属性怪兽3只<br>这张卡的①②效果1回合各能使用1次。<br>①：把这张卡1个XYZ素材取除才能发动，这张卡的攻击力上升对手场上全部怪兽原本攻击力合计的数值。<br>②：对手把卡的效果发动时（快速效果），把带有XYZ素材的这张卡送去墓地才能发动，从自己墓地按这张卡持有的XYZ素材数量把「Umbral Horror」或「Malicevorous」怪兽特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-21-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261021-1-chaos-barian-s-change.webp" alt="Chaos Barian&#x27;s Change" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Chaos Barian&#x27;s Change</h3>
-          <div class="cn">混沌异晶人的变身</div>
-          <div class="meta">通常魔法</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合只能使用其中1个，且1回合只能使用1次。<br>①：以自己场上1只「Masquerade」XYZ怪兽为对象才能发动，从额外卡组把比那只怪兽阶级高1阶或低2阶的1只「Number」怪兽当作XYZ召唤特殊召唤（把那只怪兽持有的XYZ素材转给这张卡）。<br>②：把自己墓地的这张卡除外，以自己墓地3只「Umbral Horror」怪兽或「Masquerade」XYZ怪兽为对象才能发动，那些卡按任意顺序回到卡组最下面，那之后，自己抽1张卡。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-21-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-20">
-    <div class="dayhead"><h2>2026.10.20</h2><span class="wk">周二</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261020-0-ashtrata-tamayori.webp" alt="Ashtrata Tamayori" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Ashtrata Tamayori</h3>
-          <div class="cn">鬼神童鸱 玉依<span class="arch">字段 鬼神</span></div>
-          <div class="meta">等级1 · 炎属性 · 天使族 · 协调效果怪兽 · ATK 0 / DEF 0</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①②效果1回合各能使用1次。<br>①：这张卡通常召唤·特殊召唤成功的场合才能发动，从卡组把1只「Ashtra」协调以外的怪兽守备表示特殊召唤，那之后，可以把自场上1只表侧表示怪兽变成里侧守备表示。这个回合，自己从额外卡组的特殊召唤只能用等级1的协调进行同调召唤。<br>②：自己场上的「Ashtra」卡或里侧表示的卡被卡的效果破坏的场合，可以作为代替把自己墓地的这张卡除外。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-20-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261020-1-ashtrama-yoami.webp" alt="Ashtrama Yoami" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Ashtrama Yoami</h3>
-          <div class="cn">鬼神 夜魅<span class="arch">字段 鬼神</span></div>
-          <div class="meta">等级8 · 风属性 · 魔法师族 · 同调效果怪兽 · ATK 2400 / DEF 3000</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">协调＋协调以外的怪兽1只以上<br>这张卡的①②效果1回合各能使用1次。<br>①：这张卡特殊召唤成功的场合，或者从场上送去墓地的场合才能发动，从卡组把1张「Ashtra」陷阱卡加入手牌或盖放。<br>②：自己墓地有陷阱卡的场合才能发动，把场上里侧表示的卡尽可能多地返回手牌，那之后，自己墓地有5张以上陷阱卡的场合，可以把对手场上的卡全部返回手牌。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-20-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
-  <div class="dayblock" id="d-2026-10-19">
-    <div class="dayhead"><h2>2026.10.19</h2><span class="wk">周一</span><span class="sum">OCG 2 张 · MD 0 张</span></div>
-    <section class="sec"><h3>OCG 新卡<span>2 张</span></h3><div class="grid">
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261019-0-rampant-wings-of-atlantis.webp" alt="Rampant Wings of Atlantis" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Rampant Wings of Atlantis</h3>
-          <div class="cn">亚特兰蒂斯的暴翼</div>
-          <div class="meta">等级5 · 水属性 · 海龙族 · 效果怪兽 · ATK 2000 / DEF 2400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">这张卡的①③效果1回合各能使用1次。<br>①：从手牌把这张卡、以及从手牌或自己场上表侧表示的卡中把1张魔法·陷阱卡或「海」送去墓地，以对手场上1张卡为对象才能发动，把那张卡送去墓地。<br>②：这张卡在场上存在的场合，卡名当作「海」使用。<br>③：自己场上有「Atlantis, City of the Sea Dragon」的场合，把自己墓地的这张卡除外才能发动，从手牌·卡组把1只等级4以下的海龙族怪兽特殊召唤。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-19-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb"><img src="images/IMPH-20261019-1-codaedalus.webp" alt="Codaedalus" loading="lazy"></div>
-        <div class="body">
-          <div class="row"><span class="tag t-new">新卡</span><span class="set">IMPH</span></div>
-          <h3>Codaedalus</h3>
-          <div class="cn">科泰达路斯</div>
-          <div class="meta">连接2 · 水属性 · 海龙族 · 连接效果怪兽 · ATK 1400</div>
-          
-          <details><summary>展开效果全文</summary><p class="eff">连接素材：水属性怪兽2只<br>自己1回合只能特殊召唤1次「Codaedalus」。<br>①：这张卡连接召唤成功的场合才能发动，这个回合的结束阶段，把自己墓地1张「Atlantis, City of the Sea Dragon」相关的卡（「Codaelus」除外）加入手牌。<br>②：这张卡在场上存在的场合，卡名当作「海」使用。<br>③：1回合1次，把自己场上1张表侧表示的「海」送去墓地才能发动，把场上最多2张魔法·陷阱卡送去墓地。</p></details>
-          <a class="src" href="https://www.masterduelmeta.com/articles/news/oct-19-2026/IMPH/" target="_blank" rel="noopener">原文出处 ↗</a>
-        </div>
-      </article></div></section><section class="sec"><h3>MD 新卡<span>0 张</span></h3><p class="empty">今天这一线没有新卡。</p></section>
-  </div>
+</section>
 <footer><span>数据源：masterduelmeta / YGOPRODeck · 效果中文为人工（模型）翻译，仅供速览，以官方文本为准</span>
 <span>单文件累积历史</span></footer>
 </div></div>
